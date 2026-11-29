@@ -3284,6 +3284,24 @@
       "meal": "dinner",
       "name": "Mediterranean eggplants",
       "id": 651407
+    },
+    {
+      "date": "2026-11-29",
+      "meal": "breakfast",
+      "name": "Broccoli Oatmeal Breakfast Casserole",
+      "id": 636199
+    },
+    {
+      "date": "2026-11-29",
+      "meal": "lunch",
+      "name": "Amazing Chicken Burgers",
+      "id": 632300
+    },
+    {
+      "date": "2026-11-29",
+      "meal": "dinner",
+      "name": "Strip steak with roasted cherry tomatoes and vegetable mash",
+      "id": 661948
     }
   ]
 }

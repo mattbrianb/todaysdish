@@ -1,89 +1,72 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "breakfast": {
-    "id": 663756,
-    "name": "Traditional Banana Bread",
-    "image": "https://img.spoonacular.com/recipes/663756-556x370.jpg",
+    "id": 636199,
+    "name": "Broccoli Oatmeal Breakfast Casserole",
+    "image": "https://img.spoonacular.com/recipes/636199-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 cup granulated sugar",
-      "8 tablespoons unsalted butter, room temperature",
-      "2 large eggs",
-      "3 ripe bananas",
-      "1 1/2 tablespoons milk",
-      "1 teaspoon ground cinnamon",
-      "2 cups all-purpose flour",
-      "1 teaspoon baking powder",
-      "1 teaspoon baking soda",
-      "1 teaspoon salt"
+      "2 tsp baking powder",
+      "1 \u00bd cups broccoli florets",
+      "\u00bd tsp cayenne pepper",
+      "4 large eggs",
+      "3 tbsp. low fat milk",
+      "2 cups dry quick oats",
+      "1 tbsp. olive oil",
+      "\u00be tsp salt"
     ],
     "steps": [
-      "Preheat your oven to 325 degrees F. Butter a 9x5x3-inch loaf pan.",
-      "Cream the sugar and butter in a large mixing bowl.",
-      "Add the eggs to the sugar mixture, one at a time. Beat well after adding each egg.",
-      "In a small bowl, mash the bananas with a fork.",
-      "Add the milk and cinnamon to the banana mash.",
-      "In another medium-sized bowl, add the flour, baking powder, soda and salt and mix together well.",
-      "Add the banana mixture to the butter mixture. Stir until combined.",
-      "Add the dry ingredients to the banana mixture and stir until well combined.",
-      "Pour the batter into the loaf pan and bake for 1 hour.",
-      "Bread should be done when a toothpick inserted into the center comes out clean.",
-      "Allow to cool on a rack for at least 15 minutes before slicing and serving."
+      "Preheat the oven at 350 degree Fahrenheit. Prepare 8 inch square baking dish with cooking spray.Grind the broccoli separately in a food processor and combine it with all the dry ingredients in a mixing bowl.In another bowl combine all the wet ingredients.",
+      "Pour the wet ingredients into the dry ingredients and mix well.Spoon the batter into the baking dish and put it in the oven.",
+      "Bake it for 25-30 minutes or until the fork comes out clean.",
+      "Cut into desired size and serve hot."
     ]
   },
   "lunch": {
-    "id": 665294,
-    "name": "Whole Wheat No-Yeast Pizza with Roasted Garlic, Sweet Potatoes, and Onions",
-    "image": "https://img.spoonacular.com/recipes/665294-556x370.jpg",
+    "id": 632300,
+    "name": "Amazing Chicken Burgers",
+    "image": "https://img.spoonacular.com/recipes/632300-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 tablespoon baking powder",
-      "Bulb of garlic",
-      "1 Tablespoon olive oil",
-      "1 red onion, cubed",
-      "1 roasted bulb of garlic",
-      "1 tsp rosemary",
-      "1/2 teaspoon salt",
-      "1 cup shredded mozzarella",
-      "1/2 cup skim milk",
-      "2 medium sweet potatoes, peeled and cubed",
-      "1 tsp thyme",
-      "4 cups of water",
-      "1 cup whole wheat flour",
-      "Piece of foil",
-      "Piece of foil"
+      "1 cup loosely packed finely chopped baby spinach",
+      "fresh mozzarella",
+      "1 lb lean ground chicken",
+      "1/2 cup Italian seasoned bread crumbs",
+      "1 1/2- 2 Tbsp pesto",
+      "3/4 cup finely chopped roasted peppers",
+      "salt & pepper",
+      "whole grain sandwich thins"
     ],
     "steps": [
-      "Roasted Garlic Instructions:Preheat oven to 400 degrees F.",
-      "Cut the top off the bulb of garlic, exposing the cloves.",
-      "Place the garlic on a sheet of foil large enough to wrap it up.",
-      "Drizzle olive oil over top of garlic bulb and sprinkle with salt.Tightly wrap the garlic in the foil.",
-      "Place foil in the oven and cook for 45 minutes.",
-      "Remove and unwrap garlic. Turn upside down and squeeze the cloves out of the garlic skin"
+      "In a bowl mix together the chicken, spinach, roasted peppers, pesto, bread crumbs, salt and pepper.Form into 3 equal sized patties.Cook on a hot grill pan for about 5-6 mins per side, depending on thickness and temp of the grill (pan), or until the juices run clear. Top with fresh mozzarella and place a bowl overtop to allow the steam to melt the cheese."
     ]
   },
   "dinner": {
-    "id": 651407,
-    "name": "Mediterranean eggplants",
-    "image": "https://img.spoonacular.com/recipes/651407-556x370.jpg",
+    "id": 661948,
+    "name": "Strip steak with roasted cherry tomatoes and vegetable mash",
+    "image": "https://img.spoonacular.com/recipes/661948-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "50 g almonds, ground",
-      "4 Tbs homemade bread crumbs",
-      "1 egg",
-      "4 small eggplants",
-      "50 g feta cheese, crumbled",
-      "Fresh dill, chives or basil, chopped",
-      "100 g mozzarella cheese, coarsely grated",
+      "2 Tbs balsamic vinegar",
+      "4 beef strip steaks",
+      "12 cherry tomatoes, halved",
+      "2 Tbs fresh chives, chopped",
+      "250 g green beans, fresh or frozen",
+      "250 g peas, fresh or frozen",
+      "Fresh rosemary",
+      "5 cloves garlic, minced",
       "2 tablespoons olive oil",
-      "\u00bd tsp pepper",
-      "350 g fresh sausage without the casing, approximately 8 links"
+      "\u00bc tsp pepper",
+      "250 g ricotta cheese",
+      "\u00bc tsp salt",
+      "3 tablespoons unsalted butter, divided"
     ],
     "steps": [
-      "Wash eggplants, cut the stems and halve lengthwise. Scoop out the middle.In a bowl mix and combine sausage meat, egg, feta cheese, mozzarella, almonds and pepper.With a spoon, stuff the eggplants.",
-      "Sprinkle with breadcrumbs (about  tablespoon on each eggplant) and olive oil.",
-      "Place the eggplants on a baking sheet lined with parchment paper and bake in the oven for 25 minutes on 230C.",
-      "Serve hot, sprinkled with fresh, chopped dill, chives or basil."
+      "For the marinade, mix the first 5 ingredients, add fresh rosemary.",
+      "Pour marinade over steaks and allow to stand for at least an hour, preferably overnight.Cook cherry tomatoes in a grill pan, drizzle over a little olive oil and season to taste. Set aside.",
+      "Remove the steaks from the marinade and cook for 2 minutes on each side in hot olive oil.  Reduce the heat, add butter and cook for another 2-4 minutes, turning once, depending on how rare you like your meat.",
+      "Transfer to a plate, set aside in a warm place to rest.To make the mash, cook green string beans and peas in boiling water for 8-10 minutes until tender, then drain and cool under cold water.Tip them into a food processor with the ricotta and a tablespoon of olive oil. Season with salt and pepper, blend them to a rough pure.",
+      "Transfer the mash to a pan where the stakes were cooked and gently heat it for 1 minute.To serve, divide the pure among warmed plates and arrange the steaks on top. Finish with a pile of roasted tomatoes, a drizzle of olive oil and some steamed new potatoes."
     ]
   }
 }
