@@ -1,72 +1,76 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "breakfast": {
-    "id": 636199,
-    "name": "Broccoli Oatmeal Breakfast Casserole",
-    "image": "https://img.spoonacular.com/recipes/636199-556x370.jpg",
+    "id": 716414,
+    "name": "Red, White & Blue Crepes: Happy July 4th! @driscollsberry",
+    "image": "https://img.spoonacular.com/recipes/716414-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "2 tsp baking powder",
-      "1 \u00bd cups broccoli florets",
-      "\u00bd tsp cayenne pepper",
-      "4 large eggs",
-      "3 tbsp. low fat milk",
-      "2 cups dry quick oats",
-      "1 tbsp. olive oil",
-      "\u00be tsp salt"
+      "blueberries",
+      "your favorite cr\u00eapes (here's my",
+      "crumbled feta cheese",
+      "raspberries",
+      "raspberry fruit spread or jam"
     ],
-    "steps": [
-      "Preheat the oven at 350 degree Fahrenheit. Prepare 8 inch square baking dish with cooking spray.Grind the broccoli separately in a food processor and combine it with all the dry ingredients in a mixing bowl.In another bowl combine all the wet ingredients.",
-      "Pour the wet ingredients into the dry ingredients and mix well.Spoon the batter into the baking dish and put it in the oven.",
-      "Bake it for 25-30 minutes or until the fork comes out clean.",
-      "Cut into desired size and serve hot."
-    ]
+    "steps": []
   },
   "lunch": {
-    "id": 632300,
-    "name": "Amazing Chicken Burgers",
-    "image": "https://img.spoonacular.com/recipes/632300-556x370.jpg",
-    "cookTime": 45,
+    "id": 776505,
+    "name": "Sausage & Pepperoni Stromboli",
+    "image": "https://img.spoonacular.com/recipes/776505-556x370.jpg",
+    "cookTime": 28,
     "ingredients": [
-      "1 cup loosely packed finely chopped baby spinach",
-      "fresh mozzarella",
-      "1 lb lean ground chicken",
-      "1/2 cup Italian seasoned bread crumbs",
-      "1 1/2- 2 Tbsp pesto",
-      "3/4 cup finely chopped roasted peppers",
-      "salt & pepper",
-      "whole grain sandwich thins"
+      "1 egg",
+      "1 lb Italian sausage",
+      "1 cup shredded Parmesan cheese",
+      "1 package sliced pepperoni",
+      "1 ball or roll of pizza dough (homemade is great but I used store-bought)",
+      "2 cups pizza sauce",
+      "1 cup shredded mozzarella cheese"
     ],
     "steps": [
-      "In a bowl mix together the chicken, spinach, roasted peppers, pesto, bread crumbs, salt and pepper.Form into 3 equal sized patties.Cook on a hot grill pan for about 5-6 mins per side, depending on thickness and temp of the grill (pan), or until the juices run clear. Top with fresh mozzarella and place a bowl overtop to allow the steam to melt the cheese."
+      "Cook Italian sausage in a medium skillet until browned.",
+      "Drain on paper towels and crumble into small pieces.",
+      "Heat oven to 450 degrees.",
+      "Place parchment paper on a baking pan and lightly flour.",
+      "Roll dough out to form a large rectangle.",
+      "Brush a thin layer of pizza sauce on dough.",
+      "Layer on crumbled sausage then mozzarella cheese.",
+      "Place pepperoni slices on top of cheese then sprinkle with 3/4 cup Parmesan cheese.Gently roll in short sides of dough to form a seal around filling.Starting on long side of dough, carefully roll into one third of Stromboli. Using parchment, roll dough again until reaching opposite end. Pinch together and place seam side down.",
+      "Mix egg with 1 tablespoon of water.",
+      "Brush egg mixture over Stromboli and sprinkle with remaining 1/4 Parmesan cheese.",
+      "Place in oven and IMMEDIATELY TURN OVEN DOWN to 350 degrees.",
+      "Bake for approximately 18 minutes.",
+      "Remove from oven and let rest for 10 minutes. Test center of turnover. If dough is not completely cooked, slice Stromboli in half and bake for additional 5-8 minutes.",
+      "Serve with warm pizza sauce"
     ]
   },
   "dinner": {
-    "id": 661948,
-    "name": "Strip steak with roasted cherry tomatoes and vegetable mash",
-    "image": "https://img.spoonacular.com/recipes/661948-556x370.jpg",
+    "id": 644826,
+    "name": "Gluten Free Dairy Free Sugar Free Chinese Chicken Salad",
+    "image": "https://img.spoonacular.com/recipes/644826-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "2 Tbs balsamic vinegar",
-      "4 beef strip steaks",
-      "12 cherry tomatoes, halved",
-      "2 Tbs fresh chives, chopped",
-      "250 g green beans, fresh or frozen",
-      "250 g peas, fresh or frozen",
-      "Fresh rosemary",
-      "5 cloves garlic, minced",
-      "2 tablespoons olive oil",
-      "\u00bc tsp pepper",
-      "250 g ricotta cheese",
-      "\u00bc tsp salt",
-      "3 tablespoons unsalted butter, divided"
+      "1 tsp. (5ml) of organic apple cider vinegar",
+      "1 teaspoon crushed black pepper",
+      "1 1/2 tablespoons black sesame seeds",
+      "3 carrots",
+      "1/4 C extra virgin olive oil + 7-8 Tbsp for frying",
+      "1/2 green cabbage",
+      "1/2 teaspoon kosher salt",
+      "6-8 fresh satsuma mandarins",
+      "1/2 red cabbage",
+      "3 chicken breasts (bone in, preferably organic) roasted and shredded",
+      "2 bunches romaine lettuce hearts",
+      "6 scallions",
+      "3 tablespoons sesame oil",
+      "juice of 1 mandarin (cut crosswise then tablespoon into jar over a strainer)",
+      "3 tablespoons white sesame seeds",
+      "1 1/2 tablespoons xylitol (I use Epic Dental brand)"
     ],
     "steps": [
-      "For the marinade, mix the first 5 ingredients, add fresh rosemary.",
-      "Pour marinade over steaks and allow to stand for at least an hour, preferably overnight.Cook cherry tomatoes in a grill pan, drizzle over a little olive oil and season to taste. Set aside.",
-      "Remove the steaks from the marinade and cook for 2 minutes on each side in hot olive oil.  Reduce the heat, add butter and cook for another 2-4 minutes, turning once, depending on how rare you like your meat.",
-      "Transfer to a plate, set aside in a warm place to rest.To make the mash, cook green string beans and peas in boiling water for 8-10 minutes until tender, then drain and cool under cold water.Tip them into a food processor with the ricotta and a tablespoon of olive oil. Season with salt and pepper, blend them to a rough pure.",
-      "Transfer the mash to a pan where the stakes were cooked and gently heat it for 1 minute.To serve, divide the pure among warmed plates and arrange the steaks on top. Finish with a pile of roasted tomatoes, a drizzle of olive oil and some steamed new potatoes."
+      "For the salad:Finely slice the red, and green cabbage.",
+      "Remove ends and finely slice romaine lettuce.Trim ends of scallions (white and green side) and finely slice.Peel and grate carrots, or put into a mini food processor to finely chop.Peel clementines then remove pith from slices."
     ]
   }
 }
