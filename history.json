@@ -3320,6 +3320,24 @@
       "meal": "dinner",
       "name": "Gluten Free Dairy Free Sugar Free Chinese Chicken Salad",
       "id": 644826
+    },
+    {
+      "date": "2026-12-01",
+      "meal": "breakfast",
+      "name": "Yogurt Parfait",
+      "id": 796873
+    },
+    {
+      "date": "2026-12-01",
+      "meal": "lunch",
+      "name": "Bacon & Potato Soup, Gluten & Dairy Free",
+      "id": 633263
+    },
+    {
+      "date": "2026-12-01",
+      "meal": "dinner",
+      "name": "Indian-Spiced Ground Beef Main Dish",
+      "id": 645961
     }
   ]
 }

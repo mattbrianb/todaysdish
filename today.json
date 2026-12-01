@@ -1,76 +1,84 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "breakfast": {
-    "id": 716414,
-    "name": "Red, White & Blue Crepes: Happy July 4th! @driscollsberry",
-    "image": "https://img.spoonacular.com/recipes/716414-556x370.jpg",
-    "cookTime": 45,
+    "id": 796873,
+    "name": "Yogurt Parfait",
+    "image": "https://img.spoonacular.com/recipes/796873-556x370.jpg",
+    "cookTime": 15,
     "ingredients": [
-      "blueberries",
-      "your favorite cr\u00eapes (here's my",
-      "crumbled feta cheese",
-      "raspberries",
-      "raspberry fruit spread or jam"
-    ],
-    "steps": []
-  },
-  "lunch": {
-    "id": 776505,
-    "name": "Sausage & Pepperoni Stromboli",
-    "image": "https://img.spoonacular.com/recipes/776505-556x370.jpg",
-    "cookTime": 28,
-    "ingredients": [
-      "1 egg",
-      "1 lb Italian sausage",
-      "1 cup shredded Parmesan cheese",
-      "1 package sliced pepperoni",
-      "1 ball or roll of pizza dough (homemade is great but I used store-bought)",
-      "2 cups pizza sauce",
-      "1 cup shredded mozzarella cheese"
+      "1 cup of cereal or granola",
+      "1 cup of fresh fruit",
+      "Fresh mint",
+      "2 tablespoons of honey",
+      "2 cups of plain non fat yogurt"
     ],
     "steps": [
-      "Cook Italian sausage in a medium skillet until browned.",
-      "Drain on paper towels and crumble into small pieces.",
-      "Heat oven to 450 degrees.",
-      "Place parchment paper on a baking pan and lightly flour.",
-      "Roll dough out to form a large rectangle.",
-      "Brush a thin layer of pizza sauce on dough.",
-      "Layer on crumbled sausage then mozzarella cheese.",
-      "Place pepperoni slices on top of cheese then sprinkle with 3/4 cup Parmesan cheese.Gently roll in short sides of dough to form a seal around filling.Starting on long side of dough, carefully roll into one third of Stromboli. Using parchment, roll dough again until reaching opposite end. Pinch together and place seam side down.",
-      "Mix egg with 1 tablespoon of water.",
-      "Brush egg mixture over Stromboli and sprinkle with remaining 1/4 Parmesan cheese.",
-      "Place in oven and IMMEDIATELY TURN OVEN DOWN to 350 degrees.",
-      "Bake for approximately 18 minutes.",
-      "Remove from oven and let rest for 10 minutes. Test center of turnover. If dough is not completely cooked, slice Stromboli in half and bake for additional 5-8 minutes.",
-      "Serve with warm pizza sauce"
+      "Add the honey to the plain yoghurt and mix well.In a clean tall glass cup, layer 1/2 cup of yoghurt at the bottom and allow to settle.Then place 1/4 cup fruits followed by 1/4 cup granola etc.Alternate the layers of fruits and  granola/cereal etc with yoghurt until the glass is filled.",
+      "Garnish with fresh herb leaves. Repeat the process for the second glass cup.",
+      "Serve parfaits immediately to keep granola or cereal crunchy."
+    ]
+  },
+  "lunch": {
+    "id": 633263,
+    "name": "Bacon & Potato Soup, Gluten & Dairy Free",
+    "image": "https://img.spoonacular.com/recipes/633263-556x370.jpg",
+    "cookTime": 45,
+    "ingredients": [
+      "2 Tbsp olive oil",
+      "1 cup lean bacon, chopped",
+      "2 yellow onions, diced",
+      "4 garlic cloves, minced",
+      "7 cups vegetable or chicken stock",
+      "2 1/4 cups diced red or baking potaotes",
+      "3 cups Savoy cabbage, shredded",
+      "1 tsp Worcestershire sauce",
+      "1 tsp Dijon mustard",
+      "3 Tbsp flat leaf parsley, finely chopped",
+      "Garnish with a tablespoon of lemon",
+      "Garnish with a tablespoon of lemon"
+    ],
+    "steps": [
+      "In a large stock pot, heat the olive oil over medium-high heat.",
+      "Add the chopped bacon and onions, cooking until the bacon is crisp and the onions are translucent.",
+      "Add garlic and cook for one more minute, until fragrant.",
+      "Add the chicken or vegetable stock, potatoes, cabbage, Worcestershire sauce and mustard.",
+      "Mix well and season with salt and pepper. Bring soup to a boil, then reduce heat and simmer for 30 minutes, or until potatoes are tender but not disintegrating.",
+      "Remove the pot from heat and allow it to cool for 5 minutes.",
+      "Transfer 2 1/2 cups of the soup to a blender and pulse quickly to achiever a coarse puree.",
+      "Pour blended portion back into the stock pot and return to heat. Cook, stirring often, for 5-10 minutes or until heated through.",
+      "Stir in parsley and ladle into serving bowls.",
+      "Serve with a wedge of lemon and gluten free garlic croutons."
     ]
   },
   "dinner": {
-    "id": 644826,
-    "name": "Gluten Free Dairy Free Sugar Free Chinese Chicken Salad",
-    "image": "https://img.spoonacular.com/recipes/644826-556x370.jpg",
+    "id": 645961,
+    "name": "Indian-Spiced Ground Beef Main Dish",
+    "image": "https://img.spoonacular.com/recipes/645961-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 tsp. (5ml) of organic apple cider vinegar",
-      "1 teaspoon crushed black pepper",
-      "1 1/2 tablespoons black sesame seeds",
-      "3 carrots",
-      "1/4 C extra virgin olive oil + 7-8 Tbsp for frying",
-      "1/2 green cabbage",
-      "1/2 teaspoon kosher salt",
-      "6-8 fresh satsuma mandarins",
-      "1/2 red cabbage",
-      "3 chicken breasts (bone in, preferably organic) roasted and shredded",
-      "2 bunches romaine lettuce hearts",
-      "6 scallions",
-      "3 tablespoons sesame oil",
-      "juice of 1 mandarin (cut crosswise then tablespoon into jar over a strainer)",
-      "3 tablespoons white sesame seeds",
-      "1 1/2 tablespoons xylitol (I use Epic Dental brand)"
+      "3 tablespoons canola oil",
+      "1 teaspoon red chilli powder",
+      "1/2 cup cilantro",
+      "1 inch cinnamon stick",
+      "1/4 cup fresh mint leaves",
+      "10 ounces frozen spinach, thawed",
+      "1/4 teaspoon garam masala",
+      "1 garlic glove, minced",
+      "1 teaspoon ginger paste",
+      "3 green cardamom pods",
+      "2 hot green chillies, finely sliced (less if you don't",
+      "1 pound ground beef",
+      "1/2 teaspoon ground cumin",
+      "1/4 teaspoon ground black pepper",
+      "1/2 cup onion, chopped",
+      "1 cup plain yogurt, whipped smooth",
+      "1/2 teaspoon Salt"
     ],
     "steps": [
-      "For the salad:Finely slice the red, and green cabbage.",
-      "Remove ends and finely slice romaine lettuce.Trim ends of scallions (white and green side) and finely slice.Peel and grate carrots, or put into a mini food processor to finely chop.Peel clementines then remove pith from slices."
+      "Make a paste by pureeing the spinach, cilantro and mint in a food processor, with a tbsp or two of water. (don't go overboard on the mint otherwise the whole paste tastes bitter)",
+      "Heat the oil on medium and throw in the cardamom pods, cloves and cinnamon stick. After 1 minute add the onion and saute till golden-brown.Then put in the green chillies, chopped garlic and ginger and cook for another minute.Stir in the beef, red chilli powder, ground cumin, garam masala, ground black pepper, salt and cook on medium-high heat for 10 mins, stirring often.",
+      "Add half of the yogurt and mix well till incorporated and cook for another 2 mins.Put in all of the green paste, mix well, and simmer for 10 mins.Stir in the rest of the yogurt, cooking the whole thing for a further 5 mins. Taste for salt.",
+      "Serve hot with parathas and fresh tomato salsa!"
     ]
   }
 }
