@@ -3338,6 +3338,24 @@
       "meal": "dinner",
       "name": "Indian-Spiced Ground Beef Main Dish",
       "id": 645961
+    },
+    {
+      "date": "2026-12-02",
+      "meal": "breakfast",
+      "name": "Blueberry, Chocolate & Cocao Superfood Pancakes - Gluten-Free/Paleo/Vegan",
+      "id": 1100990
+    },
+    {
+      "date": "2026-12-02",
+      "meal": "lunch",
+      "name": "Shrimp & Sausage Étouffée",
+      "id": 659909
+    },
+    {
+      "date": "2026-12-02",
+      "meal": "dinner",
+      "name": "Tuna Mexi Melts",
+      "id": 663931
     }
   ]
 }
