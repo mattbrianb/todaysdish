@@ -3356,6 +3356,24 @@
       "meal": "dinner",
       "name": "Tuna Mexi Melts",
       "id": 663931
+    },
+    {
+      "date": "2026-12-03",
+      "meal": "breakfast",
+      "name": "Peach Carrot Coconut Vegan Pancake",
+      "id": 716269
+    },
+    {
+      "date": "2026-12-03",
+      "meal": "lunch",
+      "name": "Ratatouille With Brie",
+      "id": 657939
+    },
+    {
+      "date": "2026-12-03",
+      "meal": "dinner",
+      "name": "Zesty Lime Marinated Chicken with Homemade Watermelon Salsa",
+      "id": 665642
     }
   ]
 }
