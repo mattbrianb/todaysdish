@@ -1,69 +1,80 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "breakfast": {
-    "id": 643405,
-    "name": "French Toast Croissants with Strawberries",
-    "image": "https://img.spoonacular.com/recipes/643405-556x370.jpg",
-    "cookTime": 20,
+    "id": 653472,
+    "name": "Oatmeal Pancake (Yummy & Heart Healthy)",
+    "image": "https://img.spoonacular.com/recipes/653472-556x370.jpg",
+    "cookTime": 45,
     "ingredients": [
-      "1/4 cup butter",
-      "1/2 cup butter or margarine softened",
-      "4 plain croissants split",
-      "2 eggs slightly beaten",
-      "1/3 cup milk",
-      "1 teaspoon orange peel grated",
-      "1/4 cup powdered sugar",
-      "fresh sliced strawberries"
+      "1 tablespoon Agave",
+      "1/2 cup whole wheat multi-purpose flour",
+      "1 tsp Baking powder",
+      "\u00bd cup Blueberries",
+      "\u00bd cup Egg whites",
+      "\u00bd cup Fat-free milk",
+      "1 cup Rolled or old style or Irish oats",
+      "maple syrup"
     ],
     "steps": [
-      "In small mixer bowl beat together all orange butter ingredients at medium speed, scraping bowl often, until light and fluffy (1 to 2 minutes); set aside.In pie pan stir together milk, eggs and 1 teaspoon orange peel.In 10 inch skillet or griddle melt 2 tablespoons butter over medium heat.Dip 4 croissant halves into egg mixture, turning to coat both sides.",
-      "Place croissant halves, cut side down, in skillet. Cook, turning once, until golden brown (3 to 4 minutes on each side).",
-      "Remove to serving platter; keep warm.Repeat with remaining 2 tablespoons butter and 4 croissant halves. Dust croissant halves with powdered sugar; serve with orange butter."
+      "Add oats to the milk and soak it for 3-4 hours or overnight in refrigerator.",
+      "Add egg white, wheat flour, baking powder, agave (or sugar) and blend in processor / coffee grinder.Bring a non-stick pan to medium heat and pour 5 to 7 spoons of the mix (non-stick greasing stuff or oil is not really needed for pancakes).Turn it over in 1 to 2 minutes and take out once it becomes puffy and golden color.Enjoy with 100% maple syrup."
     ]
   },
   "lunch": {
-    "id": 716377,
-    "name": "Vegetable Rice",
-    "image": "https://img.spoonacular.com/recipes/716377-556x370.jpg",
+    "id": 641200,
+    "name": "Dairy Free Chicken Salad",
+    "image": "https://img.spoonacular.com/recipes/641200-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1.5 Tablespoons of melted butter",
-      "1 teaspoon of Chili powder",
-      "2 cloves of garlic",
-      "Seasoning cubes",
-      "1.5 teaspoons of Lemon Juice",
-      "1.5 cups of Rice",
-      "2 cups of chopped green vegetables (Spinach or Ugwu)"
+      "2 tablespoons Olive Oil",
+      "1 1/2 pounds Boneless, Skinless Chicken Tenderloins",
+      "1/4 teaspoon Pepper",
+      "1/4 teaspoon Salt",
+      "1/2 teaspoon Paprika",
+      "3 whole Eggs, Boiled",
+      "1/2 cup Chopped Dill Pickles",
+      "1/2 cup Veganaise",
+      "1 tablespoon Lemon Juice",
+      "1/4 teaspoon Seasoned Salt, To Taste"
     ],
     "steps": [
-      "Wash and bring to boil your rice for about 10 minutes.Chop your green vegetables and set aside. Strain the water from the rice and reduce the heat.",
-      "Add your vegetables, butter, lemon juice and chili powder.\u00a0Chop your garlic and add to the pot of rice with your seasoning cubes. Allow steaming on low heat till the rice is soft.\u00a0",
-      "Serve your vegetable rice hot with any protein of your choice.\u00a0"
-    ],
-    "imagePad": 0.05
+      "Thaw the chicken if needed. Then, add the olive oil to a large skillet and bring to medium heat.",
+      "Add the chicken to the skillet and season with paprika, salt, and pepper. Turn every few minutes and cook until chicken is cooked through and juices run clear.",
+      "Remove the chicken and place on a large cutting board. Using 2 forks, shred the chicken and place in a large bowl.",
+      "If you havent already, boil the eggs. Want to know the perfect method for boiling eggs??? Just cover the eggs with cold water in a large pot. Then place pot over medium-high heat. As soon as it starts boiling set your timer for 7 minutes. Done!",
+      "Peel and chop up your eggs, then place them in the bowl with your shredded chicken.",
+      "Now chop up your dill pickles and throw them in the bowl as well.",
+      "Add the Veganaise, lemon juice, and seasoned salt. Toss to combine.",
+      "Serve with your favorite bread."
+    ]
   },
   "dinner": {
-    "id": 657167,
-    "name": "Prosciutto Wrapped Broccolini With Basil Crisps",
-    "image": "https://img.spoonacular.com/recipes/657167-556x370.jpg",
+    "id": 639629,
+    "name": "Classic Macaroni and Cheese",
+    "image": "https://img.spoonacular.com/recipes/639629-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 bunch of Broccolini",
-      "1 bunch of Fresh Basil",
-      "12 Thinly sliced Prosciutto or your preferred cured meat",
-      "1 cup Balsamic Vinegar",
-      "Olive Oil",
-      "Salt and Pepper"
+      "1\u20442 cup fresh bread crumbs",
+      "8 tbsp. butter",
+      "1\u20442 tsp. cayenne pepper",
+      "6 tbsp. flour",
+      "1\u20442 cup heavy cream",
+      "1 lb. short macaroni, cooked",
+      "Salt and freshly ground white pepper",
+      "4 cups grated sharp cheddar",
+      "3 3\u20444 cups hot whole milk"
     ],
     "steps": [
-      "Prepare an ice bath. Trim the bottom tip off the broccolini. Bring a large pot of water to a rolling boil.",
-      "Add a generous amount of salt. Blanch the broccolini for 30 seconds, remove, then submerge into the ice bath. When the broccolini is fully cooled, drain and pat dry with a kitchen towel.",
-      "Reduce the balsamic vinegar over medium heat until it becomes 1/4 cup of sticky syrup. Set aside.",
-      "Drop a small handful of basil leaves into the oil. Shield yourself from potential splatter. It only takes one second for the leaves to pop. Immediately fish them from the oil with a strainer and place onto a towel-lined plate. The leaves should become crisp and translucent, but not darkened or it will be bitter.",
-      "Heat up the grill and coat generously with olive oil. Grill the broccolini until slightly charred and softened. Season with salt and pepper.",
-      "Wrap the broccolini with prosciutto.",
-      "Place onto serving platter, drizzle with some extra virgin olive oil and the balsamic reduction.",
-      "Garnish with basil crisps when ready to serve."
+      "Preheat oven to 35",
+      "Melt 6 tbsp. butter in a medium saucepan over low heat.",
+      "Add flour and cook, stirring constantly, for about 4 minutes.Stir in cayenne and season to taste with salt and pepper.",
+      "Whisk in hot milk, 1/2 cup at a time, and cook, stirring, until sauce thickens. Reduce heat to low and stir in 2 cups of cheese. Cook, stirring, until cheese melts, about 2 minutes.",
+      "Combine pasta and sauce in a large bowl, and season with salt.",
+      "Sprinkle 1/2 cup cheese over the bottom of a buttered 8\"  11\" baking dish.",
+      "Place one-third of the pasta in the baking dish, top with 1/2 cup of cheese, then repeat, layering pasta and cheese, ending with cheese, making three layers in all.",
+      "Pour cream over assembled macaroni and cheese. Melt remaining butter in a skillet.",
+      "Add bread crumbs, coat with melted butter, and sprinkle over macaroni and cheese.",
+      "Bake until crust is golden, about 30 minutes. Allow to rest for 15 minutes before serving."
     ]
   }
 }

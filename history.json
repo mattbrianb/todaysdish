@@ -3392,6 +3392,24 @@
       "meal": "dinner",
       "name": "Prosciutto Wrapped Broccolini With Basil Crisps",
       "id": 657167
+    },
+    {
+      "date": "2026-12-05",
+      "meal": "breakfast",
+      "name": "Oatmeal Pancake (Yummy & Heart Healthy)",
+      "id": 653472
+    },
+    {
+      "date": "2026-12-05",
+      "meal": "lunch",
+      "name": "Dairy Free Chicken Salad",
+      "id": 641200
+    },
+    {
+      "date": "2026-12-05",
+      "meal": "dinner",
+      "name": "Classic Macaroni and Cheese",
+      "id": 639629
     }
   ]
 }
