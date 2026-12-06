@@ -1,80 +1,80 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "breakfast": {
-    "id": 653472,
-    "name": "Oatmeal Pancake (Yummy & Heart Healthy)",
-    "image": "https://img.spoonacular.com/recipes/653472-556x370.jpg",
-    "cookTime": 45,
+    "id": 639769,
+    "name": "Coconut Flour Pancakes with Blueberry Honey Compote",
+    "image": "https://img.spoonacular.com/recipes/639769-556x370.jpg",
+    "cookTime": 30,
     "ingredients": [
-      "1 tablespoon Agave",
-      "1/2 cup whole wheat multi-purpose flour",
-      "1 tsp Baking powder",
-      "\u00bd cup Blueberries",
-      "\u00bd cup Egg whites",
-      "\u00bd cup Fat-free milk",
-      "1 cup Rolled or old style or Irish oats",
-      "maple syrup"
+      "2 tablespoons honey or agave nectar",
+      "1/2 teaspoon baking powder",
+      "1/2 cup frozen blueberries",
+      "\u00bd teaspoon cinnamon",
+      "3 tablespoons coconut flour",
+      "\u00bc cup coconut milk",
+      "2 eggs",
+      "2 tablespoons honey",
+      "1 tablespoon olive oil (or 2 tablespoons melted butter)",
+      "1 pinch Salt"
     ],
     "steps": [
-      "Add oats to the milk and soak it for 3-4 hours or overnight in refrigerator.",
-      "Add egg white, wheat flour, baking powder, agave (or sugar) and blend in processor / coffee grinder.Bring a non-stick pan to medium heat and pour 5 to 7 spoons of the mix (non-stick greasing stuff or oil is not really needed for pancakes).Turn it over in 1 to 2 minutes and take out once it becomes puffy and golden color.Enjoy with 100% maple syrup."
+      "Start by preparing your blueberry topping, as it can simmer while making the pancake batter. In a small saucepan over low heat, add the frozen blueberries and agave nectar and cover with a lid. If you are using fresh blueberries, add about a tablespoon of water.  After about 3 minutes, checks on the blueberries  once juices begin to seep out, add the cinnamon and stir well.  Cover again and continue to heat blueberries for about 10 to 15 minutes, checking occasionally.  The topping is ready when the juices formed are syrupy and the blueberries are plump and hot.  If youre looking for thick syrup, simply mash the blueberries with a fork while they are cooking in the saucepan.  This time, I kept the blueberries whole. Once ready, remove from heat and leave the cover on to keep warm.While blueberries are on the stove, prepare pancake batter.  In a mixing bowl, combine all wet ingredients and beat together.",
+      "Add the coconut flour, baking powder and salt and continue to mix until all clumps are smoothed out and youre left with a very thick batter.  If you are using a mixer, you might need to scrape the sides of the bowl with a rubber spatula to get the coconut flour fully integrated. Allow batter to sit for about 5 minutes.",
+      "Heat a large skillet on medium-low. Once warm, spread a dollop of butter evenly over the skillet.  Using a spoon or rubber spatula, portion out about a third of the batter and shape it into a pancake on the skillet.  Coconut flour pancakes need to be manipulated more than the standard all-purpose flour pancakes, as coconut flour tends to hold its shape.  (Note: If your pancakes begin to melt around the edges, it is because there is not enough coconut flour in your batch.",
+      "Add more coconut flour a teaspoon at a time until the batter stays together on the skillet.)Repeat this step for the remaining 2/3 of the batter (this recipe makes 3 medium-sized pancakes), giving each pancake plenty of space for flipping. Allow pancakes to sit on the skillet for about 7 to 10 minutes. Carefully work a large spatula under each pancake and gently flip (it is easy to break coconut pancakes, so the flipping process is the most difficult part about this recipe).  Allow the pancakes to cook an additional 2 to 3 minutes then remove from heat.Top pancakes with the blueberry topping and confectioners sugar. If you are looking for more sweetness: drizzle agave nectar, honey or pure maple syrup over the tops of the cakes."
     ]
   },
   "lunch": {
-    "id": 641200,
-    "name": "Dairy Free Chicken Salad",
-    "image": "https://img.spoonacular.com/recipes/641200-556x370.jpg",
+    "id": 633132,
+    "name": "Avocado Chicken Salad",
+    "image": "https://img.spoonacular.com/recipes/633132-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "2 tablespoons Olive Oil",
-      "1 1/2 pounds Boneless, Skinless Chicken Tenderloins",
-      "1/4 teaspoon Pepper",
-      "1/4 teaspoon Salt",
-      "1/2 teaspoon Paprika",
-      "3 whole Eggs, Boiled",
-      "1/2 cup Chopped Dill Pickles",
-      "1/2 cup Veganaise",
-      "1 tablespoon Lemon Juice",
-      "1/4 teaspoon Seasoned Salt, To Taste"
+      "2 Avocados",
+      "10g Cherry tomatoes, cut to half or quarter",
+      "50ml Extra virgin olive oil",
+      "2-3 Limes or add to taste",
+      "Mayonnaise",
+      "a dash of black pepper",
+      "100g Mixed salad, roughly shredded",
+      "150-200g boneless skinless Chicken breast"
     ],
     "steps": [
-      "Thaw the chicken if needed. Then, add the olive oil to a large skillet and bring to medium heat.",
-      "Add the chicken to the skillet and season with paprika, salt, and pepper. Turn every few minutes and cook until chicken is cooked through and juices run clear.",
-      "Remove the chicken and place on a large cutting board. Using 2 forks, shred the chicken and place in a large bowl.",
-      "If you havent already, boil the eggs. Want to know the perfect method for boiling eggs??? Just cover the eggs with cold water in a large pot. Then place pot over medium-high heat. As soon as it starts boiling set your timer for 7 minutes. Done!",
-      "Peel and chop up your eggs, then place them in the bowl with your shredded chicken.",
-      "Now chop up your dill pickles and throw them in the bowl as well.",
-      "Add the Veganaise, lemon juice, and seasoned salt. Toss to combine.",
-      "Serve with your favorite bread."
+      "Season chicken breast with a little salt and pepper then place in a pot of boiling water until cooked. Leave to cool and cut into cubes, set aside.",
+      "Cut avocados into cubes.",
+      "Place mixed salad in a large bowl and add olive oil and lime juice, toss well and divide mixed salad into two serving bowls.",
+      "Place avocados, chicken meat and cherry tomatoes evenly on top of salad.",
+      "Drizzle mayonaise  and a dash of black pepper over salad and serve."
     ]
   },
   "dinner": {
-    "id": 639629,
-    "name": "Classic Macaroni and Cheese",
-    "image": "https://img.spoonacular.com/recipes/639629-556x370.jpg",
+    "id": 635795,
+    "name": "Braised Bean Curds",
+    "image": "https://img.spoonacular.com/recipes/635795-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1\u20442 cup fresh bread crumbs",
-      "8 tbsp. butter",
-      "1\u20442 tsp. cayenne pepper",
-      "6 tbsp. flour",
-      "1\u20442 cup heavy cream",
-      "1 lb. short macaroni, cooked",
-      "Salt and freshly ground white pepper",
-      "4 cups grated sharp cheddar",
-      "3 3\u20444 cups hot whole milk"
+      "150 grams Bell peppers",
+      "1/2 teaspoon Chicken bouillon",
+      "1 teaspoon Cornstarch",
+      "Some frying oil",
+      "20 grams Dried black mushrooms",
+      "1 tablespoon Oyster sauce",
+      "1 teaspoon Jiafan rice wine",
+      "salt",
+      "1 stalk Scallion chunks",
+      "A few drops of sesame oil",
+      "1/2 tablespoon Dark soya sauce",
+      "300 grams Bean curds-tofu",
+      "1 tablespoon Tap water",
+      "100 mls Water",
+      "12 cloves garlic, peeled and left whole"
     ],
     "steps": [
-      "Preheat oven to 35",
-      "Melt 6 tbsp. butter in a medium saucepan over low heat.",
-      "Add flour and cook, stirring constantly, for about 4 minutes.Stir in cayenne and season to taste with salt and pepper.",
-      "Whisk in hot milk, 1/2 cup at a time, and cook, stirring, until sauce thickens. Reduce heat to low and stir in 2 cups of cheese. Cook, stirring, until cheese melts, about 2 minutes.",
-      "Combine pasta and sauce in a large bowl, and season with salt.",
-      "Sprinkle 1/2 cup cheese over the bottom of a buttered 8\"  11\" baking dish.",
-      "Place one-third of the pasta in the baking dish, top with 1/2 cup of cheese, then repeat, layering pasta and cheese, ending with cheese, making three layers in all.",
-      "Pour cream over assembled macaroni and cheese. Melt remaining butter in a skillet.",
-      "Add bread crumbs, coat with melted butter, and sprinkle over macaroni and cheese.",
-      "Bake until crust is golden, about 30 minutes. Allow to rest for 15 minutes before serving."
+      "Cut the bean curd into rectangular pieces. Soak dried mushrooms in water until they soften. Squeeze off the excess water and shred. Save the soaking water. Shred the bell peppers.",
+      "Heat up a skillet with oil until hot. Pan-fry the bean curd until golden brown.Remain a bit of oil in the same skillet to stir fry the minced garlic and mushrooms until aromatic.",
+      "Add in shredded bell peppers and stir-fry briefly, then drizzle in rice wine, chicken bouillon, dark soya and oyster sauces.",
+      "Pour in soaking liquid and bean curd pieces. Cover and simmer for 3-5 minutes. Stir in cornstarch mixed with a tablespoon of cold water. Increase the heat and cook until sauce has thickened.",
+      "Add in scallion and the sesame oil, toss through and serve at once with steamed rice."
     ]
   }
 }

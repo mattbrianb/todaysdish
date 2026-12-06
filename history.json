@@ -3410,6 +3410,24 @@
       "meal": "dinner",
       "name": "Classic Macaroni and Cheese",
       "id": 639629
+    },
+    {
+      "date": "2026-12-06",
+      "meal": "breakfast",
+      "name": "Coconut Flour Pancakes with Blueberry Honey Compote",
+      "id": 639769
+    },
+    {
+      "date": "2026-12-06",
+      "meal": "lunch",
+      "name": "Avocado Chicken Salad",
+      "id": 633132
+    },
+    {
+      "date": "2026-12-06",
+      "meal": "dinner",
+      "name": "Braised Bean Curds",
+      "id": 635795
     }
   ]
 }
