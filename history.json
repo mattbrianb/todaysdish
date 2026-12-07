@@ -3428,6 +3428,24 @@
       "meal": "dinner",
       "name": "Braised Bean Curds",
       "id": 635795
+    },
+    {
+      "date": "2026-12-07",
+      "meal": "breakfast",
+      "name": "Whole Grain Pumpkin Bread",
+      "id": 665257
+    },
+    {
+      "date": "2026-12-07",
+      "meal": "lunch",
+      "name": "Easy Vegetable Beef Soup",
+      "id": 715447
+    },
+    {
+      "date": "2026-12-07",
+      "meal": "dinner",
+      "name": "Spinach Salad with Strawberry Vinaigrette",
+      "id": 661340
     }
   ]
 }
