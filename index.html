@@ -63,6 +63,8 @@
   <div class="tiles" id="tiles"></div>
   <p class="streak" id="streak" aria-live="polite" hidden></p>
   <p class="crowd" id="crowd" hidden></p>
+  <!-- After an "I'm eating this" tap: a quiet pointer to the support card on About -->
+  <p class="eat-count" id="chipIn" style="margin-top: 12px" hidden>Enjoying Today's Dish? <a href="./about.html#support">Chip in</a> to keep it cooking</p>
 
   <div class="actions-col">
     <button type="button" class="btn-primary" onclick="openShareModal()">Tell your table</button>
@@ -311,6 +313,7 @@ function renderEating() {
     line.textContent = "🔥 " + n + "-day streak. Tap I'm eating this to keep it going";
   }
   line.hidden = !picks.length && n === 0;
+  document.getElementById("chipIn").hidden = !picks.length;
   renderCounts();
 }
 
