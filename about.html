@@ -25,7 +25,8 @@
 <style>
 .about { display: flex; flex-direction: column; gap: 16px; margin-top: 20px; }
 .about h2 { font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--red); }
-.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+/* ".card ol" indents lists by 20px; these numbered steps line up with the card's text instead */
+.card .steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .steps li { display: flex; gap: 12px; align-items: flex-start; line-height: 1.5; font-size: 16px; }
 .step-num {
   flex-shrink: 0;
@@ -41,7 +42,8 @@
 }
 /* Support card: PayPal as the main button, GitHub Sponsors as the outlined one */
 .support { scroll-margin-top: 16px; }
-.support-btns { display: flex; flex-direction: column; gap: 12px; margin-top: 4px; }
+/* Room under the buttons for their raised edge, so it never touches the note */
+.support-btns { display: flex; flex-direction: column; gap: 16px; margin: 6px 0 18px; }
 .support-alt {
   min-height: 54px;
   display: flex;
@@ -55,14 +57,15 @@
   letter-spacing: 0.1em;
   text-transform: uppercase;
   text-decoration: none;
-  box-shadow: 0 4px 0 var(--btn-base);
+  /* Same raised edge as the PayPal button beside it */
+  box-shadow: 0 5px 0 var(--btn-base);
   transition: transform 90ms ease-out, box-shadow 90ms ease-out;
 }
 .support-alt:hover { color: var(--red); }
-.support-alt:active { transform: translateY(4px); box-shadow: 0 0 0 var(--btn-base); }
-.support-note { font-size: 14px; color: var(--muted); line-height: 1.45; }
+.support-alt:active { transform: translateY(5px); box-shadow: 0 0 0 var(--btn-base); }
+.card .support-note { text-align: center; font-size: 14px; color: var(--muted); line-height: 1.45; }
 @media (min-width: 640px) {
-  .support-btns { flex-direction: row; }
+  .support-btns { flex-direction: row; gap: 12px; }
   .support-btns > * { flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) {
