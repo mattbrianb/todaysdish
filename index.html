@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/diner.css?v=20261110g">
+<link rel="stylesheet" href="assets/diner.css?v=20261208a">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -37,7 +37,7 @@
 </head>
 
 <body class="home">
-<script src="assets/common.js?v=20261110g"></script>
+<script src="assets/common.js?v=20261208a"></script>
 <div class="checker" aria-hidden="true"></div>
 
 <header class="site-header">
@@ -61,8 +61,13 @@
   </ol>
 
   <div class="tiles" id="tiles"></div>
-  <p class="streak" id="streak" aria-live="polite" hidden></p>
-  <p class="crowd" id="crowd" hidden></p>
+  <!-- Regulars card: a hole punched for each of the last seven days you ate along -->
+  <section class="punch" id="punch" hidden aria-labelledby="punchTitle">
+    <div class="punch-head"><span class="punch-title" id="punchTitle">Regulars card</span><span class="punch-count" id="punchCount"></span></div>
+    <ol class="punch-days" id="punchDays"></ol>
+    <p class="punch-note" id="punchNote" aria-live="polite"></p>
+  </section>
+  <p class="crowd" id="crowd" hidden><span id="crowdNum"></span> people are eating today's specials</p>
   <!-- After an "I'm eating this" tap: a quiet pointer to the support card on About -->
   <p class="eat-count" id="chipIn" style="margin-top: 12px" hidden>Enjoying Today's Dish? <a href="./about.html#support">Chip in</a> to keep it cooking</p>
 
@@ -85,8 +90,10 @@
   <div class="footer-social">
     <a class="ig-link" href="https://www.instagram.com/todaysdish.food/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span class="sr-only">Instagram</span></a>
     <a class="ig-link" href="https://www.facebook.com/todaysdish.food" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span class="sr-only">Facebook</span></a>
-    <button type="button" class="theme-btn" onclick="toggleDark()" aria-label="Toggle dark mode">
-      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5Z" fill="currentColor"/></svg>
+    <button type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Night mode" onclick="toggleDark()">
+      <span class="knob"></span>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5Z" fill="currentColor"/></svg>
     </button>
   </div>
   <p class="footer-note">New ideas. One day at a time.</p>
@@ -104,7 +111,7 @@
     <h2 class="sheet-name" id="recipeName"></h2>
     <p class="sheet-meta" id="recipeMeta"></p>
     <button type="button" class="eat-btn" id="eatBtn" aria-pressed="false" onclick="toggleEating()">I'm eating this</button>
-    <p class="eat-count" id="eatCount" hidden></p>
+    <p class="eat-count" id="eatCount" hidden><span id="eatNum"></span> people are eating this today</p>
     <a class="ig-tag" id="igTag" href="https://www.instagram.com/todaysdish.food/" target="_blank" rel="noopener" hidden><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Made it? Post your plate with <b>#TodaysDish</b></span></a>
     <h3>Ingredients</h3>
     <ul id="recipeIngredients"></ul>
@@ -149,14 +156,35 @@ function renderBoard(data) {
 
   const board = document.getElementById("board");
   const tiles = document.getElementById("tiles");
+  // First visit of the day: the dish names drop onto the board letter by letter, like
+  // someone setting today's menu. Later visits that day show it straight away.
+  const fresh = store("todaysdish_board_seen") !== data.date && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  store("todaysdish_board_seen", data.date);
+  if (fresh) board.classList.add("dropping");
+  const letter = { i: 0 };
+  // The photos rise into view in order (breakfast, lunch, dinner) as each one loads
+  tiles.classList.add("revealing");
+  const start = performance.now();
+  let n = 0;
   for (const [key, label] of MEALS) {
     const d = data[key];
     if (!d) continue;
+    const order = n++;
     // The dish name on the board opens its recipe too (people tap it)
-    const dish = el("button", "board-dish", shortName(d.name));
+    const name = shortName(d.name);
+    const dish = el("button", "board-dish");
     dish.type = "button";
     dish.onclick = () => openRecipe(key, label);
-    board.append(el("div", "board-meal", label), dish);
+    const meal = el("div", "board-meal", label);
+    if (fresh) {
+      meal.classList.add("fade");
+      meal.style.setProperty("--i", letter.i += 4);
+      dish.setAttribute("aria-label", name);
+      dish.append(...dropLetters(name, letter));
+    } else {
+      dish.textContent = name;
+    }
+    board.append(meal, dish);
 
     // Each tile: the photo opens the recipe; its own button says "I'm eating this" in one tap
     const tile = el("div", "tile");
@@ -166,14 +194,20 @@ function renderBoard(data) {
     open.setAttribute("aria-label", label + ": " + d.name + ". See recipe");
     open.onclick = () => openRecipe(key, label);
     const img = el("img");
-    img.src = d.image;
     img.alt = "";
+    const show = () => {
+      img.style.setProperty("--d", Math.max(0, order * 140 - (performance.now() - start)) + "ms");
+      img.classList.add("in");
+    };
+    img.addEventListener("load", show, { once: true });
+    img.addEventListener("error", show, { once: true });
+    img.src = d.image;
     zoomPastBars(img, d);
     const photo = el("span", "tile-photo");
     // On a computer the meal and dish are written on the photo (hidden on phones)
     const text = el("span", "tile-text");
     text.append(el("span", "tile-kicker", [label, cookTime(d)].filter(Boolean).join(" · ")), el("span", "tile-name", shortName(d.name)));
-    photo.append(img, text, el("span", "tile-check", "✓"));
+    photo.append(img, text, el("span", "stamp", "Order up"));
     open.append(photo, el("span", "tile-label", label));
     if (cookTime(d)) open.append(el("span", "tile-time", cookTime(d)));
     open.append(el("span", "tile-hint", "See recipe ›"));
@@ -196,12 +230,31 @@ function renderBoard(data) {
     tiles.append(tile);
   }
   board.append(el("div", "board-foot", "No substitutions"), el("div", "board-next", ""));
+  // Anything slow to load still shows after a few seconds
+  setTimeout(() => tiles.querySelectorAll("img:not(.in)").forEach(i => i.classList.add("in")), 4000);
   updateCountdown();
   setInterval(updateCountdown, 30000);
   renderEating();
 
   const names = MEALS.filter(([k]) => data[k]).map(([k, label]) => label + ": " + shortName(data[k].name));
   setShareText("Today's specials 🍽️ " + names.join(". ") + ". Everybody eats the same today #TodaysDish");
+}
+
+// Each letter in its own span (words kept whole so they never break mid-word)
+function dropLetters(text, letter) {
+  const out = [];
+  text.split(" ").forEach((w, k) => {
+    if (k) out.push(document.createTextNode(" "));
+    const word = el("span", "w");
+    word.setAttribute("aria-hidden", "true");
+    for (const c of w) {
+      const s = el("span", "ch", c);
+      s.style.setProperty("--i", letter.i++);
+      word.append(s);
+    }
+    out.push(word);
+  });
+  return out;
 }
 
 // Some photos have white bars baked in at the sides (imagePad, measured by the daily job)
@@ -216,16 +269,13 @@ function openRecipe(key, label) {
   img.src = d.image;
   img.alt = d.name;
   zoomPastBars(img, d);
-  document.getElementById("recipeImgWrap").replaceChildren(img);
+  document.getElementById("recipeImgWrap").replaceChildren(img, el("span", "stamp", "Order up"));
   document.getElementById("recipeMeal").textContent = label;
   document.getElementById("recipeName").textContent = d.name;
   const n = Array.isArray(d.ingredients) ? d.ingredients.length : 0;
   document.getElementById("recipeMeta").textContent = [cookTime(d), n ? n + " ingredients" : ""].filter(Boolean).join(" · ");
 
-  const ing = document.getElementById("recipeIngredients");
-  ing.replaceChildren(...(d.ingredients || []).map(i => el("li", "", i)));
-  const steps = document.getElementById("recipeSteps");
-  steps.replaceChildren(...(d.steps || []).map(s => el("li", "", s)));
+  fillChecklist(document.getElementById("recipeIngredients"), document.getElementById("recipeSteps"), d.ingredients || [], d.steps || [], today.date + ":" + key);
 
   openMeal = key;
   renderEating();
@@ -279,10 +329,49 @@ function toggleEating(meal = openMeal) {
   renderEating();
   sendEating(meal, adding);
   if (adding) {
+    stampDish(meal);
+    if (picks.size === 1) punchToday();
+    // A short buzz on phones that support it (only straight after a real tap)
+    if (navigator.vibrate && (!navigator.userActivation || navigator.userActivation.isActive)) navigator.vibrate(15);
     const n = streakDays(log, today.date);
-    showToast(n > 1 ? "Enjoy! 🔥 " + n + "-day streak" : "Enjoy! Come back tomorrow to start a streak 🔥");
+    showToast(n > 1 ? "Enjoy! 🔥 " + n + "-day streak" : "Enjoy! Come back tomorrow to start a streak 🔥", 2200, "Order up");
     offerMondayEmail();
   }
+}
+
+// "Order up": the stamp lands on the dish's photo (and the open recipe's), and a +1 floats up
+function stampDish(meal) {
+  const tile = document.querySelector('.tile[data-meal="' + meal + '"]');
+  const sheetOpen = openMeal === meal && document.getElementById("recipeOverlay").classList.contains("open");
+  const targets = [tile];
+  if (openMeal === meal) targets.push(document.getElementById("recipeImgWrap"));
+  targets.forEach(t => {
+    if (!t) return;
+    t.classList.remove("stamping");
+    t.getBoundingClientRect();
+    t.classList.add("stamping");
+    setTimeout(() => t.classList.remove("stamping"), 600);
+  });
+  const plus = el("span", "plus", "+1");
+  if (sheetOpen) {
+    const btn = document.getElementById("eatBtn");
+    plus.style.top = (btn.offsetTop - 12) + "px";
+    plus.style.bottom = "auto";
+    btn.parentElement.append(plus);
+  } else if (tile) {
+    tile.append(plus);
+  }
+  setTimeout(() => plus.remove(), 800);
+}
+
+// Today's hole on the Regulars card is punched out
+function punchToday() {
+  const li = document.querySelector("#punchDays .today");
+  if (!li) return;
+  const chad = el("span", "chad");
+  li.classList.add("punching");
+  li.querySelector(".hole").append(chad);
+  setTimeout(() => { li.classList.remove("punching"); chad.remove(); }, 850);
 }
 
 function renderEating() {
@@ -303,16 +392,28 @@ function renderEating() {
   btn.setAttribute("aria-pressed", on ? "true" : "false");
   btn.textContent = on ? "✓ You're eating this" : "I'm eating this";
   document.getElementById("igTag").hidden = !on;
+  document.getElementById("recipeImgWrap").classList.toggle("eating", !!on);
 
+  // Regulars card: the last seven days, a punched hole for each day with a pick
   const n = streakDays(log, today.date);
-  const line = document.getElementById("streak");
+  document.getElementById("punch").hidden = Object.keys(log).length === 0;
+  const days = [];
+  for (let k = 6; k >= 0; k--) days.push(shiftDate(today.date, -k));
+  document.getElementById("punchDays").replaceChildren(...days.map((d, k) => {
+    const isToday = k === 6, got = (log[d] || []).length > 0;
+    const name = isToday ? "Today" : parseLocalDate(d).toLocaleDateString("en-GB", { weekday: "short" });
+    const li = el("li", (got ? "punched" : "") + (isToday ? " today" : ""));
+    li.setAttribute("aria-label", name + (got ? ": punched" : ": not yet"));
+    li.append(el("span", "hole"), el("span", "day", name));
+    return li;
+  }));
+  document.getElementById("punchCount").replaceChildren(...(n > 0
+    ? [el("b", "", String(n)), document.createTextNode("-day streak")]
+    : [document.createTextNode("Start a streak")]));
   const labels = MEALS.filter(([k]) => picks.includes(k)).map(([, l]) => l.toLowerCase());
-  if (picks.length) {
-    line.textContent = (n > 1 ? "🔥 " + n + "-day streak · " : "") + "You're eating today's " + labels.join(" and ");
-  } else if (n > 0) {
-    line.textContent = "🔥 " + n + "-day streak. Tap I'm eating this to keep it going";
-  }
-  line.hidden = !picks.length && n === 0;
+  document.getElementById("punchNote").textContent = picks.length
+    ? "Punched! You're eating today's " + labels.join(" and ") + ". See you tomorrow"
+    : n > 0 ? "Tap I'm eating this to keep your " + n + "-day streak" : "Tap I'm eating this to punch today's hole";
   document.getElementById("chipIn").hidden = !picks.length;
   renderCounts();
 }
@@ -354,11 +455,31 @@ function sendEating(meal, eating) {
     body: JSON.stringify({ day: today.date, meal, device, eating })
   }).then(r => r.ok ? r.json() : null).then(takeCounts).catch(() => {});
 }
+// Counts roll to a new number like a diner ticket counter
+function setOdo(box, n) {
+  const text = n.toLocaleString();
+  if (box.dataset.value === text) return;
+  box.dataset.value = text;
+  const shape = text.replace(/\d/g, "0");
+  if (box.dataset.shape !== shape) {
+    // New width: build the digit wheels at 0, then roll them up to the number
+    box.dataset.shape = shape;
+    box.className = "odo";
+    box.innerHTML = [...text].map(c => /\d/.test(c)
+      ? '<span class="odo-d" aria-hidden="true"><span class="odo-c">' + "0123456789".split("").map(x => "<span>" + x + "</span>").join("") + "</span></span>"
+      : '<span aria-hidden="true">' + c + "</span>").join("") + '<span class="sr-only"></span>';
+    box.getBoundingClientRect();
+  }
+  box.querySelector(".sr-only").textContent = text;
+  const digits = [...text].filter(c => /\d/.test(c));
+  box.querySelectorAll(".odo-c").forEach((c, i) => { c.style.transform = "translateY(-" + (digits[i] * 1.3) + "em)"; });
+}
+
 function renderCounts() {
   const crowd = document.getElementById("crowd");
   const people = counts ? counts.people : 0;
   crowd.hidden = people < SHOW_COUNTS_FROM;
-  crowd.textContent = people.toLocaleString() + " people are eating today's specials";
+  setOdo(document.getElementById("crowdNum"), people);
 
   document.querySelectorAll(".tile").forEach(t => {
     const n = counts ? counts[t.dataset.meal] || 0 : 0;
@@ -369,7 +490,7 @@ function renderCounts() {
   const one = document.getElementById("eatCount");
   const n = counts && openMeal ? counts[openMeal] || 0 : 0;
   one.hidden = n < SHOW_COUNTS_FROM;
-  one.textContent = n.toLocaleString() + " people are eating this today";
+  setOdo(document.getElementById("eatNum"), n);
 }
 
 // "no-cache" revalidates with the server so returning visitors never see yesterday's cached file

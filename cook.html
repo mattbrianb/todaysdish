@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto+Condensed:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/diner.css?v=20261110g">
+<link rel="stylesheet" href="assets/diner.css?v=20261208a">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -79,21 +79,43 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   cursor: pointer;
+  margin-bottom: 4px;
+  box-shadow: 0 4px 0 var(--btn-base);
+  transition: transform 90ms ease-out, box-shadow 90ms ease-out;
 }
+.inline-btn:active { transform: translateY(4px); box-shadow: 0 0 0 var(--btn-base); }
 .small { color: var(--muted); font-size: 14px; }
 
 .spinner-overlay { position: fixed; inset: 0; background: rgba(20, 12, 8, 0.45); display: none; align-items: center; justify-content: center; z-index: 9999; }
 .spinner-box { background: var(--card); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); display: flex; gap: 12px; align-items: center; }
-.spinner { width: 22px; height: 22px; border-radius: 50%; border: 3px solid var(--border); border-top-color: var(--btn); animation: spin 0.9s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
+/* Loading: a little pan flipping a pancake */
+.pan { position: relative; flex: none; width: 60px; height: 42px; }
+.skillet { position: absolute; left: 0; bottom: 2px; width: 42px; height: 11px; border-radius: 0 0 22px 22px; background: var(--ink); transform-origin: 85% 50%; animation: pan-tilt 1.3s ease-in-out infinite; }
+.handle { position: absolute; left: 38px; bottom: 8px; width: 22px; height: 5px; border-radius: 3px; background: var(--ink); transform-origin: 0 50%; animation: pan-tilt 1.3s ease-in-out infinite; }
+.cake { position: absolute; left: 7px; bottom: 11px; width: 28px; height: 7px; border-radius: 50%; background: var(--gold); box-shadow: inset 0 -2px 0 #C9962A; animation: cake-flip 1.3s ease-in-out infinite; }
+@keyframes cake-flip { 0%, 20% { transform: translateY(0) rotate(0); } 55% { transform: translateY(-22px) rotate(180deg); } 80%, 100% { transform: translateY(0) rotate(360deg); } }
+@keyframes pan-tilt { 0%, 15% { transform: rotate(0); } 25% { transform: rotate(-7deg); } 40%, 100% { transform: rotate(0); } }
+
+/* Ingredients as chips: type one and press Enter, or tap Quick add */
+.chipbox { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 50px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); cursor: text; }
+.chipbox:focus-within { border-color: var(--btn); }
+.chip { display: inline-flex; align-items: center; gap: 2px; min-height: 34px; padding: 0 4px 0 12px; border-radius: 999px; background: var(--felt); color: var(--letter); font-size: 15px; font-weight: 700; animation: chip-pop 260ms cubic-bezier(0.3, 1.5, 0.5, 1); }
+.chip button { width: 30px; height: 30px; border: none; border-radius: 50%; background: none; color: inherit; font-size: 17px; cursor: pointer; }
+@keyframes chip-pop { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+.chip-input { flex: 1 1 140px; min-width: 0; min-height: 36px; border: none; outline: none; background: transparent; color: var(--ink); font: 16px "Roboto Condensed", Arial, sans-serif; }
+.quick { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 12px; }
+.quick > span { margin-right: 2px; font-size: 14px; font-weight: 700; color: var(--muted); }
+.stub { min-height: 36px; padding: 0 12px; border: 1.5px dashed var(--btn); border-radius: 8px; background: var(--card); color: var(--ink); font: 700 14px "Roboto Condensed", Arial, sans-serif; cursor: pointer; transition: transform 120ms var(--ease-out); }
+.stub:active { transform: scale(0.96); }
+@media (prefers-reduced-motion: reduce) { .skillet, .handle, .cake, .chip { animation: none; } }
 </style>
 </head>
 
 <body>
-<script src="assets/common.js?v=20261110g"></script>
+<script src="assets/common.js?v=20261208a"></script>
 <div class="spinner-overlay" id="spinnerOverlay">
   <div class="spinner-box" role="status">
-    <div class="spinner"></div>
+    <div class="pan" aria-hidden="true"><span class="skillet"></span><span class="handle"></span><span class="cake"></span></div>
     <div class="small" id="spinnerText">Loading…</div>
   </div>
 </div>
@@ -109,8 +131,11 @@
   <p class="page-sub">Not feeling today's specials? Tell us what's in your kitchen.</p>
 
   <div class="card search-box">
+    <div class="chipbox" id="chipBox">
+      <input class="chip-input" id="ingredientsInput" placeholder="Add an ingredient" aria-label="Add an ingredient, then press Enter" enterkeyhint="done" autocomplete="off" autocapitalize="none">
+    </div>
+    <div class="quick" id="quickAdd"><span>Quick add</span></div>
     <div class="search-row">
-      <input class="input" id="ingredientsInput" placeholder="e.g. onion, tomato, chicken" aria-label="Ingredients you have" enterkeyhint="search">
       <select class="input" id="dietSelect" aria-label="Diet">
         <option value="any" selected>Diet: Any</option>
         <option value="vegan">Diet: Vegan only</option>
@@ -119,7 +144,7 @@
       </select>
       <button type="button" class="btn-primary" id="searchBtn" onclick="searchByIngredients()">Search</button>
     </div>
-    <p class="help">Separate ingredients with commas. Results change a little each time you search.</p>
+    <p class="help">Type an ingredient and press Enter, or tap Quick add. Results change a little each time you search.</p>
     <div class="status" id="searchStatus" aria-live="polite"></div>
   </div>
 
@@ -153,8 +178,10 @@
   <div class="footer-social">
     <a class="ig-link" href="https://www.instagram.com/todaysdish.food/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span class="sr-only">Instagram</span></a>
     <a class="ig-link" href="https://www.facebook.com/todaysdish.food" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span class="sr-only">Facebook</span></a>
-    <button type="button" class="theme-btn" onclick="toggleDark()" aria-label="Toggle dark mode">
-      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5Z" fill="currentColor"/></svg>
+    <button type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Night mode" onclick="toggleDark()">
+      <span class="knob"></span>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5Z" fill="currentColor"/></svg>
     </button>
   </div>
   <p class="footer-note">New ideas. One day at a time.</p>
@@ -329,8 +356,7 @@ function openCookRecipe(recipe, matchedCount, requiredCount) {
       ? [el("h3", "", "You'll also need"), listOf("ul", missed)]
       : [el("p", "small", "Looks like you have most of what's needed.")])
   );
-  document.getElementById("cookRecipeIngredients").replaceChildren(...listItems(recipe.ingredients));
-  document.getElementById("cookRecipeSteps").replaceChildren(...listItems(recipe.steps));
+  fillChecklist(document.getElementById("cookRecipeIngredients"), document.getElementById("cookRecipeSteps"), recipe.ingredients || [], recipe.steps || [], "cook:" + safeText(recipe.id || recipe.name));
   openOverlay("cookRecipeOverlay");
 }
 
@@ -353,14 +379,14 @@ async function searchByIngredients() {
     return;
   }
 
-  const raw = rawEl.value.trim();
+  const raw = getRaw().trim();
   const diet = dietEl.value;
 
   gridEl.innerHTML = "";
   setStatus("");
 
   if (!raw) {
-    setStatus("Please enter ingredients separated by commas.");
+    setStatus("Add at least one ingredient first.");
     return;
   }
 
@@ -503,10 +529,77 @@ async function searchByIngredients() {
   }
 }
 
-// Enter key triggers search
-document.getElementById("ingredientsInput").addEventListener("keydown", (e) => {
-  if (e.key === "Enter") searchByIngredients();
+/* Ingredients as chips: type one and press Enter (or a comma), or tap Quick add.
+   The search still sends them as one comma-separated list, as before. */
+const QUICK = ["eggs", "chicken", "onion", "tomato", "rice", "cheese", "pasta", "potato"];
+const MAX_CHIPS = 12;
+const chips = [];
+const chipBox = document.getElementById("chipBox");
+const ingInput = document.getElementById("ingredientsInput");
+
+function addChips(text) {
+  String(text).split(",").map(s => s.trim().toLowerCase()).filter(Boolean).forEach(x => {
+    if (!chips.includes(x) && chips.length < MAX_CHIPS) chips.push(x);
+  });
+  renderChips();
+}
+function removeChip(x) {
+  const i = chips.indexOf(x);
+  if (i >= 0) chips.splice(i, 1);
+  renderChips();
+}
+function renderChips() {
+  chipBox.querySelectorAll(".chip").forEach(c => { if (!chips.includes(c.dataset.x)) c.remove(); });
+  const shown = new Set([...chipBox.querySelectorAll(".chip")].map(c => c.dataset.x));
+  chips.forEach(x => {
+    if (shown.has(x)) return;
+    const c = el("span", "chip");
+    c.dataset.x = x;
+    c.append(x);
+    const b = el("button", "", "×");
+    b.type = "button";
+    b.setAttribute("aria-label", "Remove " + x);
+    b.onclick = () => { removeChip(x); ingInput.focus(); };
+    c.append(b);
+    chipBox.insertBefore(c, ingInput);
+  });
+  document.querySelectorAll("#quickAdd .stub").forEach(s => { s.hidden = chips.includes(s.dataset.x); });
+  ingInput.placeholder = chips.length ? "Add another" : "Add an ingredient";
+}
+// Whatever is typed but not yet a chip counts too
+function getRaw() {
+  if (ingInput.value.trim()) { addChips(ingInput.value); ingInput.value = ""; }
+  return chips.join(", ");
+}
+
+document.getElementById("quickAdd").append(...QUICK.map(x => {
+  const s = el("button", "stub", "+ " + x[0].toUpperCase() + x.slice(1));
+  s.type = "button";
+  s.dataset.x = x;
+  s.onclick = () => addChips(x);
+  return s;
+}));
+ingInput.addEventListener("keydown", (e) => {
+  if (e.key === "Enter") {
+    e.preventDefault();
+    if (ingInput.value.trim()) { addChips(ingInput.value); ingInput.value = ""; }
+    else if (chips.length) searchByIngredients();
+  } else if (e.key === ",") {
+    e.preventDefault();
+    addChips(ingInput.value);
+    ingInput.value = "";
+  } else if (e.key === "Backspace" && !ingInput.value && chips.length) {
+    removeChip(chips[chips.length - 1]);
+  }
 });
+// Some phone keyboards type a comma without a key event, so split on input as well
+ingInput.addEventListener("input", () => {
+  if (!ingInput.value.includes(",")) return;
+  const parts = ingInput.value.split(",");
+  ingInput.value = parts.pop();
+  addChips(parts.join(","));
+});
+chipBox.addEventListener("click", (e) => { if (e.target === chipBox) ingInput.focus(); });
 </script>
 </body>
 </html>

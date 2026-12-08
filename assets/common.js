@@ -8,15 +8,96 @@ if (localStorage.getItem("dark") === "true") document.body.classList.add("dark")
 function toggleDark() {
   document.body.classList.toggle("dark");
   localStorage.setItem("dark", document.body.classList.contains("dark"));
+  syncThemeSwitch();
+}
+// The footer's day and night switch says which side it's on
+function syncThemeSwitch() {
+  const on = document.body.classList.contains("dark") ? "true" : "false";
+  document.querySelectorAll(".theme-switch").forEach(b => b.setAttribute("aria-checked", on));
 }
 
-function showToast(msg, ms = 1600) {
+// A paper order ticket slides up with a ringing bell. kick is an optional small red line above the message
+const BELL = '<svg class="bell" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v4l-2 3h16l-2-3V9a6 6 0 0 0-6-6Z" fill="currentColor"/><circle cx="12" cy="19.5" r="2" fill="currentColor"/></svg>';
+function showToast(msg, ms = 1600, kick = "") {
   const t = document.getElementById("toast");
   if (!t) return;
-  t.textContent = msg;
+  t.querySelector(".toast-msg").textContent = msg;
+  t.querySelector(".toast-kick").textContent = kick;
+  const bell = t.querySelector(".bell");
+  bell.classList.remove("ring");
+  bell.getBoundingClientRect(); // restart the ring on a second message
+  bell.classList.add("ring");
   t.classList.add("show");
   clearTimeout(showToast._timer);
   showToast._timer = setTimeout(() => { t.classList.remove("show"); }, ms);
+}
+
+/* Recipe sheets: tap an ingredient or a step to tick it off while cooking. The next step to
+   do is shaded. Ticks stay on this device for the rest of the day, per recipe. */
+const TICKS_KEY = "todaysdish_ticks";
+const TICK_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 4.5"/></svg>';
+function localDayKey() {
+  const d = new Date();
+  return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+}
+function loadTicks() {
+  try {
+    const t = JSON.parse(localStorage.getItem(TICKS_KEY));
+    if (t && t.day === localDayKey() && t.r) return t;
+  } catch (e) {}
+  return { day: localDayKey(), r: {} };
+}
+function fillChecklist(ingList, stepList, ingredients, steps, recipeKey) {
+  const ticks = loadTicks();
+  const mine = ticks.r[recipeKey] || { i: [], s: [] };
+  let prog = ingList.previousElementSibling;
+  if (!prog || !prog.classList.contains("ck-prog")) {
+    prog = document.createElement("p");
+    prog.className = "ck-prog";
+    prog.setAttribute("aria-live", "polite");
+    ingList.before(prog);
+  }
+  const update = () => {
+    const n = mine.i.length, total = ingredients.length;
+    prog.hidden = !total;
+    prog.textContent = n === total ? "All ingredients ready" : n + " of " + total + " ready";
+    const next = [...stepList.querySelectorAll(".ck")].find(b => b.getAttribute("aria-pressed") !== "true");
+    stepList.querySelectorAll(".ck").forEach(b => b.classList.toggle("next", b === next));
+  };
+  const make = (list, items, kind) => {
+    list.classList.add("check");
+    list.classList.toggle("check-steps", kind === "s");
+    list.replaceChildren(...items.map((text, n) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "ck";
+      b.setAttribute("aria-pressed", mine[kind].includes(n) ? "true" : "false");
+      const mark = document.createElement("span");
+      if (kind === "s") { mark.className = "num"; mark.textContent = n + 1; }
+      else { mark.className = "box"; mark.innerHTML = TICK_SVG; }
+      const t = document.createElement("span");
+      t.className = "txt";
+      t.textContent = String(text);
+      b.append(mark, t);
+      b.addEventListener("click", () => {
+        const on = b.getAttribute("aria-pressed") !== "true";
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+        const set = new Set(mine[kind]);
+        if (on) set.add(n); else set.delete(n);
+        mine[kind] = [...set];
+        const fresh = loadTicks();
+        fresh.r[recipeKey] = mine;
+        try { localStorage.setItem(TICKS_KEY, JSON.stringify(fresh)); } catch (e) {}
+        update();
+      });
+      const li = document.createElement("li");
+      li.append(b);
+      return li;
+    }));
+  };
+  make(ingList, Array.isArray(ingredients) ? ingredients : [], "i");
+  make(stepList, Array.isArray(steps) ? steps : [], "s");
+  update();
 }
 
 /* Overlays (share sheet, recipe sheet) */
@@ -244,7 +325,7 @@ document.addEventListener("DOMContentLoaded", () => {
   ).join("");
 
   document.body.insertAdjacentHTML("beforeend", `
-    <div class="toast" id="toast" role="status">Copied link ✅</div>
+    <div class="toast" id="toast" role="status">${BELL}<span class="toast-kick"></span><span class="toast-msg">Copied link ✅</span></div>
     <div class="overlay" id="shareOverlay">
       <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
         <div class="sheet-head">
@@ -284,5 +365,6 @@ document.addEventListener("DOMContentLoaded", () => {
     params.delete("email");
     history.replaceState(null, "", location.pathname + (params.toString() ? "?" + params : "") + location.hash);
   }
+  syncThemeSwitch();
   autoMondayEmail(NEWS_POPUP_DELAY_MS);
 });
