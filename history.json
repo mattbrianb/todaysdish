@@ -3482,6 +3482,24 @@
       "meal": "dinner",
       "name": "Chicken thighs wrapped in prosciutto",
       "id": 638385
+    },
+    {
+      "date": "2026-12-10",
+      "meal": "breakfast",
+      "name": "Overnight Oatmeal",
+      "id": 654271
+    },
+    {
+      "date": "2026-12-10",
+      "meal": "lunch",
+      "name": "Easy Homemade Rice and Beans",
+      "id": 716627
+    },
+    {
+      "date": "2026-12-10",
+      "meal": "dinner",
+      "name": "Easy Gift Lasagna",
+      "id": 641974
     }
   ]
 }

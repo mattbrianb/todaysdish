@@ -1,66 +1,62 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "breakfast": {
-    "id": 655186,
-    "name": "Peaches And Cream Oatmeal",
-    "image": "https://img.spoonacular.com/recipes/655186-556x370.jpg",
+    "id": 654271,
+    "name": "Overnight Oatmeal",
+    "image": "https://img.spoonacular.com/recipes/654271-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1/4 cup frozen peaches",
-      "cup quick cooking oats",
-      "1/2 cup non-fat milk",
-      "2 teaspoons low fat cream cheese",
-      "1 teaspoon agave",
-      "1/2 teaspoon cinnamon"
+      "1 cup dried cranberries",
+      "1 cup dried figs",
+      "1/2 cup half-and-half",
+      "1 cup steel-cut oats",
+      "4 cups water"
     ],
     "steps": [
-      "Microwave the peaches for 30 seconds.",
-      "Add oats, milk, cream cheese, agave and cinnamon.  Microwave for 1 minute, stir, and enjoy!"
-    ]
+      "In a crock-pot, combine all ingredients and set to low heat. Cover and let cook for 8 to 9 hours.Stir and remove to serving bowls. This method works best if started before you go to bed. This way your oatmeal will be finished by morning.This recipe yields 4 servings."
+    ],
+    "imagePad": 0.085
   },
   "lunch": {
-    "id": 633258,
-    "name": "Bacon & Crimini Mushroom Risotto",
-    "image": "https://img.spoonacular.com/recipes/633258-556x370.jpg",
-    "cookTime": 45,
+    "id": 716627,
+    "name": "Easy Homemade Rice and Beans",
+    "image": "https://img.spoonacular.com/recipes/716627-556x370.jpg",
+    "cookTime": 35,
     "ingredients": [
-      "1/2 pound bacon, chopped",
-      "1 medium onion, chopped",
-      "1 garlic clove, minced",
-      "1 pack sliced crimini mushrooms",
-      "1 cup white wine",
-      "1 3/4 cups Arborio rice",
-      "1 cup of white wine",
-      "5 cups chicken broth",
-      "1/2 cup heavy cream",
-      "1 cup grated parmesan",
-      "Pinch of salt and pepper"
+      "1 15-ounce can black beans, not drained",
+      "1 10-ounce can Rotel tomatoes with diced green chilies, not drained",
+      "2 tsp chili powder",
+      "1/2 tsp cumin",
+      "1/4 tsp ground black pepper",
+      "optional: 4-5 dashes of hot sauce",
+      "1 tsp olive oil",
+      "1/4 cup onion, chopped",
+      "1/2 cup uncooked rice",
+      "3 Tbsp water"
     ],
     "steps": [
-      "Add 5 cups of chicken broth to a large pot.",
-      "Heat until almost boiling.  In another large pot, add bacon and onions and saut until bacon is crispy and onions are tender.",
-      "Add the entire pack of mushrooms and stir until mushrooms are browned and juicy, about 5-7 minutes.",
-      "Add 1 large clove of garlic, minced.  Stir for about one minute.  Dump in your rice.  Stir about 2 minutes.",
-      "Add in your wine. Stir until mostly absorbed.  Begin ladling in broth a cup at a time.  After you ladle in one, stir until just until absorbed, then add another one.  Continue until all broth is used.  Stir in cream and cheese and stir until cream absorbs ju"
+      "Heat the olive oil in a large pot over medium heat.",
+      "Add onions and saute until soft, or for about 5 minutes.",
+      "Add all other remaining ingredients and stir together. Increase the heat to medium high and bring to a boil. Cover and reduce heat to medium low so that the mixture simmers. Cook for 15-20 minutes, or until rice is fluffy and liquid is absorbed.*",
+      "Serve with salsa, cheese, and sour cream."
     ]
   },
   "dinner": {
-    "id": 638385,
-    "name": "Chicken thighs wrapped in prosciutto",
-    "image": "https://img.spoonacular.com/recipes/638385-556x370.jpg",
+    "id": 641974,
+    "name": "Easy Gift Lasagna",
+    "image": "https://img.spoonacular.com/recipes/641974-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 Tbs fresh basil, chopped",
-      "1 Tbs fresh thyme, chopped",
-      "1 lemon, juiced",
-      "6 thin slices prosciutto",
-      "6 chicken thighs, boned out, skinless"
+      "9 Lasagna noodles \u2013 cooked according to package instructions",
+      "2 Tbsp. olive oil",
+      "1 cup fresh grated Parmesan cheese",
+      "1 small container Ricotta Cheese",
+      "4 cups shredded Mozzarella Cheese",
+      "1 batch of \u201cBest Ever Spaghetti Sauce\u201d"
     ],
     "steps": [
-      "Marinate the chicken with the thyme, basil, lemon juice and lemon peel for 1 hour.",
-      "Remove and drain the excess marinade, then wrap each piece of meat in the prosciutto.",
-      "Place onto a roasting tray and cook for 25 minutes in the oven at 200C.",
-      "Serve with chilled beetroot salad."
+      "Prepare Sauce according to instructions and set aside.Prepare Lasagna noodles according to package instructions be sure to salt the water. After drained, toss with olive oil to help prevent sticking",
+      "Cut Lasagna noodles to the required length to fit in the pan. Save the smaller pieces as you may need to piece them together while making the lasagna.Set your containers out in a row in front of you. Coat the bottom of each pan with one large spoonful of sauce. Then begin to layer noodles, Spoonfulls of ricotta cheese that are sufficient to coat the noodles, several spoonfuls of sauce to make a layer over the ricotta, shredded mozzarella to cover the sauce then repeat starting with the noodles again. Should make 2-3 layers depending on depth of pan. End with layer of Mozzarella cheese and sprinkle the parmesan over the top.Cover with the included top and label with a sharpie marker  name of dish, instructions for preparation and date of preparation. Use by date."
     ]
   }
 }
