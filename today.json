@@ -1,62 +1,99 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "breakfast": {
-    "id": 654271,
-    "name": "Overnight Oatmeal",
-    "image": "https://img.spoonacular.com/recipes/654271-556x370.jpg",
+    "id": 658300,
+    "name": "Rich Jelly Scones",
+    "image": "https://img.spoonacular.com/recipes/658300-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 cup dried cranberries",
-      "1 cup dried figs",
-      "1/2 cup half-and-half",
-      "1 cup steel-cut oats",
-      "4 cups water"
+      "2 cups all purpose flour",
+      "1/4 cup granulated white sugar",
+      "2 teaspoons baking powder",
+      "1/4 teaspoon baking soda",
+      "1/4 teaspoon salt",
+      "1/2 cup unsalted butter, very cold",
+      "2 eggs",
+      "cup milk",
+      "1 1/2 teaspoons pure vanilla extract",
+      "Thick jam or fruit preserves",
+      "1 large egg, beaten well",
+      "1 tablespoon milk"
     ],
     "steps": [
-      "In a crock-pot, combine all ingredients and set to low heat. Cover and let cook for 8 to 9 hours.Stir and remove to serving bowls. This method works best if started before you go to bed. This way your oatmeal will be finished by morning.This recipe yields 4 servings."
-    ],
-    "imagePad": 0.085
+      "Pre-heat oven to 400 degrees.",
+      "Mix dry ingredients together.",
+      "Cut butter into the dry ingredients using a fork or hand-held pastry blender. When well blended, the mixture will have the look of crumbly sand.",
+      "Add the vanilla, eggs, and milk, mixing only long enough to blend the ingredients. *You do not want to begin to melt the butter into the flour mixture by over-mixing.",
+      "Turn the dough onto a lightly floured counter top or pastry board. Shape it into a round disc 8 inches across, slightly thicker in the center.",
+      "Using a long knife, cut the dough into eight even pie-shaped portions.",
+      "Place scones on a lightly greased baking sheet. Using a spoon, press a well into the wide end of each triangle, and fill the well with a spoonful of fruit jam.",
+      "Brush the exposed surface of each scone with the milk/egg mixture,",
+      "Bake for twenty-five minutes, until scones are a beautiful golden brown."
+    ]
   },
   "lunch": {
-    "id": 716627,
-    "name": "Easy Homemade Rice and Beans",
-    "image": "https://img.spoonacular.com/recipes/716627-556x370.jpg",
-    "cookTime": 35,
+    "id": 716004,
+    "name": "Quinoa and Chickpea Salad with Sun-Dried Tomatoes and Dried Cherries",
+    "image": "https://img.spoonacular.com/recipes/716004-556x370.jpg",
+    "cookTime": 45,
     "ingredients": [
-      "1 15-ounce can black beans, not drained",
-      "1 10-ounce can Rotel tomatoes with diced green chilies, not drained",
-      "2 tsp chili powder",
-      "1/2 tsp cumin",
-      "1/4 tsp ground black pepper",
-      "optional: 4-5 dashes of hot sauce",
-      "1 tsp olive oil",
-      "1/4 cup onion, chopped",
-      "1/2 cup uncooked rice",
-      "3 Tbsp water"
+      "1/3 cup raw cashews, chopped or left whole",
+      "1/3 cup dried cherries",
+      "1/2 cup dried chickpeas (1 1/2 cups cooked or 1 14 oz can)",
+      "1/2 teaspoon dried thyme",
+      "1/2 teaspoon ground cumin",
+      "1 1/2 tablespoons honey",
+      "1 medium orange, juiced",
+      "2 tablespoons olive oil",
+      "1 cup dried quinoa (2 cups cooked)",
+      "2 teaspoons red wine vinegar",
+      "sea salt and fresh cracked black pepper to taste",
+      "1/2 cup sun-dried tomatoes",
+      "1/2 teaspoon turmeric"
     ],
     "steps": [
-      "Heat the olive oil in a large pot over medium heat.",
-      "Add onions and saute until soft, or for about 5 minutes.",
-      "Add all other remaining ingredients and stir together. Increase the heat to medium high and bring to a boil. Cover and reduce heat to medium low so that the mixture simmers. Cook for 15-20 minutes, or until rice is fluffy and liquid is absorbed.*",
-      "Serve with salsa, cheese, and sour cream."
+      "Rinse the quinoa and soak for 8 hours or overnight in 2 cups of water. Rinse the chickpeas and soak for 8 hours or overnight in several inches of water.Rinse the chickpeas and transfer to a small saucepan. Cover with fresh water and bring to a boil. Reduce heat to medium-low, cover, and simmer for 1 hour or until buttery soft.While the chickpeas are cooking, soak the sun-dried tomatoes in hot water for 30 minutes, then drain and chop. Meanwhile, bring the quinoa to a boil in a medium saucepan. Reduce heat to the lowest setting, cover, and simmer for 15 minutes or until the water is absorbed.",
+      "Remove from heat and wait 5 minutes before fluffing with a fork.Meanwhile, toast the cashews in a dry unoiled skillet or saucepan over medium-low heat, tossing or stirring frequently, for 10 minutes until browned.",
+      "Transfer the chickpeas, quinoa, sun-dried tomatoes, cashews and dried cherries to a large mixing bowl.",
+      "Whisk the dressing ingredients together and pour over the salad. Stir to combine and serve at room temperature or chilled."
     ]
   },
   "dinner": {
-    "id": 641974,
-    "name": "Easy Gift Lasagna",
-    "image": "https://img.spoonacular.com/recipes/641974-556x370.jpg",
+    "id": 645671,
+    "name": "Grilled Chicken with Sateay Sauce",
+    "image": "https://img.spoonacular.com/recipes/645671-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "9 Lasagna noodles \u2013 cooked according to package instructions",
-      "2 Tbsp. olive oil",
-      "1 cup fresh grated Parmesan cheese",
-      "1 small container Ricotta Cheese",
-      "4 cups shredded Mozzarella Cheese",
-      "1 batch of \u201cBest Ever Spaghetti Sauce\u201d"
+      "\u00be cup freshly squeezed lemon juice (4-5 lemons)",
+      "\u00be cup good olive oil",
+      "2 teaspoons salt",
+      "1 tablespoon minced fresh thyme leaves",
+      "2-pound boneless chicken breasts, halved and skinless",
+      "1-tablespoon good olive oil",
+      "1-tablespoon dark sesame oil",
+      "2/3-cup small-diced red onion",
+      "1 \u00bd teaspoons minced garlic",
+      "1 \u00bd minced fresh ginger root",
+      "\u00bc teaspoon crushed red wine pepper flakes",
+      "2 tablespoons good red wine vinegar",
+      "\u00bc cup light brown sugar packed",
+      "2 tablespoons soy sauce",
+      "\u00bd cup smooth peanut butter",
+      "\u00bc ketchup",
+      "2 tablespoons dry sherry",
+      "1-\u00bd teaspoons freshly squeezed lime juice (I used 2 limes)"
     ],
     "steps": [
-      "Prepare Sauce according to instructions and set aside.Prepare Lasagna noodles according to package instructions be sure to salt the water. After drained, toss with olive oil to help prevent sticking",
-      "Cut Lasagna noodles to the required length to fit in the pan. Save the smaller pieces as you may need to piece them together while making the lasagna.Set your containers out in a row in front of you. Coat the bottom of each pan with one large spoonful of sauce. Then begin to layer noodles, Spoonfulls of ricotta cheese that are sufficient to coat the noodles, several spoonfuls of sauce to make a layer over the ricotta, shredded mozzarella to cover the sauce then repeat starting with the noodles again. Should make 2-3 layers depending on depth of pan. End with layer of Mozzarella cheese and sprinkle the parmesan over the top.Cover with the included top and label with a sharpie marker  name of dish, instructions for preparation and date of preparation. Use by date."
+      "Whisk together the lemon juice, olive oil, salt, pepper, and thyme.",
+      "Pour over the chicken breasts in a large bowl.",
+      "Cover and marinate in the refrigerator for 6 hours or overnight. (The longer the chicken marinates, the better it will taste).",
+      "Heat the grill and cook the chicken breasts for 10 minutes on each side, until just cooked through.",
+      "Remove from the grill, cover and let stand for a couple of minutes before serving.",
+      "For the Satay Sauce",
+      "Cook the olive oil, sesame oil, red onion, garlic, ginger root, and red pepper flakes in a small, heavy bottomed pot on medium heat until the onion is transparent, 10 to 15 minutes.",
+      "In a bowl whisk in the vinegar, sugar, soy sauce, peanut butter, ketchup, sherry and lime juice.",
+      "Add to the onion mixture and cook for 1 minute.",
+      "Cool and use alongside the chicken."
     ]
   }
 }
