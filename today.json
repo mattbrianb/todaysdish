@@ -1,99 +1,71 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "breakfast": {
-    "id": 658300,
-    "name": "Rich Jelly Scones",
-    "image": "https://img.spoonacular.com/recipes/658300-556x370.jpg",
+    "id": 655235,
+    "name": "Peanut Butter and Jelly Smoothie",
+    "image": "https://img.spoonacular.com/recipes/655235-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "2 cups all purpose flour",
-      "1/4 cup granulated white sugar",
-      "2 teaspoons baking powder",
-      "1/4 teaspoon baking soda",
-      "1/4 teaspoon salt",
-      "1/2 cup unsalted butter, very cold",
-      "2 eggs",
-      "cup milk",
-      "1 1/2 teaspoons pure vanilla extract",
-      "Thick jam or fruit preserves",
-      "1 large egg, beaten well",
-      "1 tablespoon milk"
+      "1 cup almond milk or other non-dairy milk (see my almond milk recipe)",
+      "2 bananas, smashed (I used frozen)",
+      "1/2 cup peanut butter",
+      "\u00bd cup strawberries (about 3 strawberries) or 1 Tbsp strawberry jam"
     ],
     "steps": [
-      "Pre-heat oven to 400 degrees.",
-      "Mix dry ingredients together.",
-      "Cut butter into the dry ingredients using a fork or hand-held pastry blender. When well blended, the mixture will have the look of crumbly sand.",
-      "Add the vanilla, eggs, and milk, mixing only long enough to blend the ingredients. *You do not want to begin to melt the butter into the flour mixture by over-mixing.",
-      "Turn the dough onto a lightly floured counter top or pastry board. Shape it into a round disc 8 inches across, slightly thicker in the center.",
-      "Using a long knife, cut the dough into eight even pie-shaped portions.",
-      "Place scones on a lightly greased baking sheet. Using a spoon, press a well into the wide end of each triangle, and fill the well with a spoonful of fruit jam.",
-      "Brush the exposed surface of each scone with the milk/egg mixture,",
-      "Bake for twenty-five minutes, until scones are a beautiful golden brown."
+      "Place ingredients in a high speed blender like Blendtec for super smooth texture, blend on high.If using a regular blender put milk and strawberries in then blend.Next, add banana pieces and peanut butter, process until smooth.",
+      "Garnish with crushed peanuts and serve."
     ]
   },
   "lunch": {
-    "id": 716004,
-    "name": "Quinoa and Chickpea Salad with Sun-Dried Tomatoes and Dried Cherries",
-    "image": "https://img.spoonacular.com/recipes/716004-556x370.jpg",
+    "id": 654965,
+    "name": "Pasta With Wild Mushrooms, Peas and Bacon",
+    "image": "https://img.spoonacular.com/recipes/654965-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1/3 cup raw cashews, chopped or left whole",
-      "1/3 cup dried cherries",
-      "1/2 cup dried chickpeas (1 1/2 cups cooked or 1 14 oz can)",
-      "1/2 teaspoon dried thyme",
-      "1/2 teaspoon ground cumin",
-      "1 1/2 tablespoons honey",
-      "1 medium orange, juiced",
-      "2 tablespoons olive oil",
-      "1 cup dried quinoa (2 cups cooked)",
-      "2 teaspoons red wine vinegar",
-      "sea salt and fresh cracked black pepper to taste",
-      "1/2 cup sun-dried tomatoes",
-      "1/2 teaspoon turmeric"
+      "10 ounces whole wheat fettuccine",
+      "1 cup of mixed wild mushrooms, cleaned, with stems trimmed to your liking",
+      "cup of fresh, shelled English peas",
+      "2 inches slices of good quality bacon, cut up into 1 cubes",
+      "3 tablespoons of olive oil",
+      "salt and pepper, to taste",
+      "1 large shallot, chopped finely",
+      "Parmeggiano Reggiano, to taste",
+      "2 tablespoons of fresh parsley, chopped finely",
+      "2 cloves of garlic, minced"
     ],
     "steps": [
-      "Rinse the quinoa and soak for 8 hours or overnight in 2 cups of water. Rinse the chickpeas and soak for 8 hours or overnight in several inches of water.Rinse the chickpeas and transfer to a small saucepan. Cover with fresh water and bring to a boil. Reduce heat to medium-low, cover, and simmer for 1 hour or until buttery soft.While the chickpeas are cooking, soak the sun-dried tomatoes in hot water for 30 minutes, then drain and chop. Meanwhile, bring the quinoa to a boil in a medium saucepan. Reduce heat to the lowest setting, cover, and simmer for 15 minutes or until the water is absorbed.",
-      "Remove from heat and wait 5 minutes before fluffing with a fork.Meanwhile, toast the cashews in a dry unoiled skillet or saucepan over medium-low heat, tossing or stirring frequently, for 10 minutes until browned.",
-      "Transfer the chickpeas, quinoa, sun-dried tomatoes, cashews and dried cherries to a large mixing bowl.",
-      "Whisk the dressing ingredients together and pour over the salad. Stir to combine and serve at room temperature or chilled."
+      "Heat 2 tablespoons of olive oil in a non-stick saute pan over medium heat.",
+      "Add in the chopped shallot, garlic and bacon, cooking until the shallot softens and then bacon begins to crisp up nicely.",
+      "Toss in the mushrooms (make sure you've sliced any large ones), sauteing everything together for another 5-6 minutes, or until the mushrooms reach your desired consistency (tender, but not falling apart).",
+      "Meanwhile, cook the pasta until it is al dente. I prefer to use a nice whole wheat fettuccine for this recipe as it pairs well with the nuttiness of the mushrooms. Once the pasta is cooked, drain it and set aside.",
+      "Add the peas and parsley to the skillet, season with salt and pepper and cook for just a minute or two before tossing in the pasta and mixing well, coating the pasta with the oils and fat.",
+      "Remove the skillet from the heat and put the pasta into a large serving bowl. Shave a generous amount of Parmeggiano Reggiano over the dish, tossing to combine.",
+      "Serve with additional cheese and salt and fresh pepper, to your liking."
     ]
   },
   "dinner": {
-    "id": 645671,
-    "name": "Grilled Chicken with Sateay Sauce",
-    "image": "https://img.spoonacular.com/recipes/645671-556x370.jpg",
+    "id": 645670,
+    "name": "Grilled Chicken With Pineapple Salsa",
+    "image": "https://img.spoonacular.com/recipes/645670-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "\u00be cup freshly squeezed lemon juice (4-5 lemons)",
-      "\u00be cup good olive oil",
-      "2 teaspoons salt",
-      "1 tablespoon minced fresh thyme leaves",
-      "2-pound boneless chicken breasts, halved and skinless",
-      "1-tablespoon good olive oil",
-      "1-tablespoon dark sesame oil",
-      "2/3-cup small-diced red onion",
-      "1 \u00bd teaspoons minced garlic",
-      "1 \u00bd minced fresh ginger root",
-      "\u00bc teaspoon crushed red wine pepper flakes",
-      "2 tablespoons good red wine vinegar",
-      "\u00bc cup light brown sugar packed",
-      "2 tablespoons soy sauce",
-      "\u00bd cup smooth peanut butter",
-      "\u00bc ketchup",
-      "2 tablespoons dry sherry",
-      "1-\u00bd teaspoons freshly squeezed lime juice (I used 2 limes)"
+      "Cooked rice",
+      "3 clv garlic, chopped",
+      "3 green onions, sliced",
+      "1 tablespoon (15 ml) honey",
+      "1 jalapeno pepper (seeded), 1/4 inch chunks",
+      "2 tablespoons (30 ml) lime juice",
+      "1 mango (seeded), 1/2 inch chunks",
+      "1 fresh pineapple, 1/2 inch chunks",
+      "1 sweet red pepper, 1/4 inch chunks",
+      "4 boneless, skinless chicken breasts"
     ],
     "steps": [
-      "Whisk together the lemon juice, olive oil, salt, pepper, and thyme.",
-      "Pour over the chicken breasts in a large bowl.",
-      "Cover and marinate in the refrigerator for 6 hours or overnight. (The longer the chicken marinates, the better it will taste).",
-      "Heat the grill and cook the chicken breasts for 10 minutes on each side, until just cooked through.",
-      "Remove from the grill, cover and let stand for a couple of minutes before serving.",
-      "For the Satay Sauce",
-      "Cook the olive oil, sesame oil, red onion, garlic, ginger root, and red pepper flakes in a small, heavy bottomed pot on medium heat until the onion is transparent, 10 to 15 minutes.",
-      "In a bowl whisk in the vinegar, sugar, soy sauce, peanut butter, ketchup, sherry and lime juice.",
-      "Add to the onion mixture and cook for 1 minute.",
-      "Cool and use alongside the chicken."
-    ]
+      "Make marinade of 1/3 cup lime juice, 1/3 cup olive oil, 1 teaspoon salt, and 1/4 teaspoon pepper.Marinate chicken overnight.",
+      "Combine salsa.",
+      "Saute pineapple, mango, peppers, onions, and garlic.",
+      "Add lime juice and honey and refrigerate (up to 24 hours).Bring to room temperature to serve. Grill chicken breasts and serve with sauce and white rice."
+    ],
+    "imagePad": 0.085
   }
 }
