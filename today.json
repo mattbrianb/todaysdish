@@ -1,70 +1,83 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "breakfast": {
-    "id": 655235,
-    "name": "Peanut Butter and Jelly Smoothie",
-    "image": "https://img.spoonacular.com/recipes/655235-556x370.jpg",
+    "id": 637776,
+    "name": "Cherry Pancakes for One",
+    "image": "https://img.spoonacular.com/recipes/637776-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 cup almond milk or other non-dairy milk (see my almond milk recipe)",
-      "2 bananas, smashed (I used frozen)",
-      "1/2 cup peanut butter",
-      "\u00bd cup strawberries (about 3 strawberries) or 1 Tbsp strawberry jam"
+      "1/4-cup greek yogurt, non fat , plain",
+      "1 egg whites",
+      "1/2-tsp almond extract",
+      "3 Tbsp. whole-wheat pastry flour",
+      "1/4-tsp baking soda",
+      "1/4 tsp sugar",
+      "Dash of Salt",
+      "1/3 cup whole cherries, pitted, cut in half or in quarters depending on size of cherries",
+      "1/2 cups cherries, pitted, cut in half",
+      "1/4 cup pancake syrup (I used Mrs. Butterworths sugar free syrup)"
     ],
     "steps": [
-      "Place ingredients in a high speed blender like Blendtec for super smooth texture, blend on high.If using a regular blender put milk and strawberries in then blend.Next, add banana pieces and peanut butter, process until smooth.",
-      "Garnish with crushed peanuts and serve."
+      "Mix greek yogurt, egg white & almond extract into a small bowl",
+      "In a separate bowl combine flour, baking soda, sugar, & salt",
+      "Combine and whisk till evenly mixed",
+      "Fold in 1/3 cup cherries",
+      "Place 1/4-cup batter onto non-stick skillet and cook till bubbles start appearing through the top of the pancake and then flip. NOTE: Cook on medium heat and I flattened out my batter with the spatula to cook more evenly.",
+      "About 1-2 minutes on each side"
     ]
   },
   "lunch": {
-    "id": 654965,
-    "name": "Pasta With Wild Mushrooms, Peas and Bacon",
-    "image": "https://img.spoonacular.com/recipes/654965-556x370.jpg",
+    "id": 663985,
+    "name": "Turkey and Rice Stuffed Acorn Squash",
+    "image": "https://img.spoonacular.com/recipes/663985-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "10 ounces whole wheat fettuccine",
-      "1 cup of mixed wild mushrooms, cleaned, with stems trimmed to your liking",
-      "cup of fresh, shelled English peas",
-      "2 inches slices of good quality bacon, cut up into 1 cubes",
-      "3 tablespoons of olive oil",
-      "salt and pepper, to taste",
-      "1 large shallot, chopped finely",
-      "Parmeggiano Reggiano, to taste",
-      "2 tablespoons of fresh parsley, chopped finely",
-      "2 cloves of garlic, minced"
+      "3 tablespoons olive oil",
+      "3 smalls acorn squash",
+      "1 cup brown basmati rice",
+      "1 small onion",
+      "2 cloves garlic",
+      "1 1/4 pounds (or 1 package) lean ground turkey",
+      "1 package baby bella mushrooms",
+      "1 bag spinach",
+      "2 tablespoons vegeta seasoning",
+      "1/2 teaspoon bell pepper flakes",
+      "Salt and pepper",
+      "1/2 cup whole wheat bread crumbs"
     ],
     "steps": [
-      "Heat 2 tablespoons of olive oil in a non-stick saute pan over medium heat.",
-      "Add in the chopped shallot, garlic and bacon, cooking until the shallot softens and then bacon begins to crisp up nicely.",
-      "Toss in the mushrooms (make sure you've sliced any large ones), sauteing everything together for another 5-6 minutes, or until the mushrooms reach your desired consistency (tender, but not falling apart).",
-      "Meanwhile, cook the pasta until it is al dente. I prefer to use a nice whole wheat fettuccine for this recipe as it pairs well with the nuttiness of the mushrooms. Once the pasta is cooked, drain it and set aside.",
-      "Add the peas and parsley to the skillet, season with salt and pepper and cook for just a minute or two before tossing in the pasta and mixing well, coating the pasta with the oils and fat.",
-      "Remove the skillet from the heat and put the pasta into a large serving bowl. Shave a generous amount of Parmeggiano Reggiano over the dish, tossing to combine.",
-      "Serve with additional cheese and salt and fresh pepper, to your liking."
+      "Prepare rice according to package instructions. (I either cook the rice in chicken stock, or this time I used water and added 1 tablespoon vegeta seasoning to the water to add flavor to the rice as it cooks.)",
+      "Meanwhile preheat oven to 375 degrees.",
+      "Cut squash in half and drizzle with olive oil, salt and pepper. Roast skin side down for 30 minutes.",
+      "Heat 1 tablespoon olive oil in large skilled.",
+      "Add diced onions. Cook until translucent.",
+      "Add garlic and cook for 1 minute longer.",
+      "Add turkey, 1 tablespoon vegeta, red pepper, salt and pepper. Cook until turkey is browned and almost cooked through. Rough chop the mushrooms and add to the pan. Cook until mushrooms are softened.",
+      "Add rice and spinach and stir until spinach is just wilted.",
+      "Stuff the squash with the meat and rice mixture and top with bread crumbs. (Either toss bread crumbs with 2 teaspoons olive oil, or I just spray them with spray olive oil to make sure that they brown in the oven.",
+      "Bake stuffed squash in oven until bread crumbs are browned."
     ]
   },
   "dinner": {
-    "id": 645670,
-    "name": "Grilled Chicken With Pineapple Salsa",
-    "image": "https://img.spoonacular.com/recipes/645670-556x370.jpg",
+    "id": 655573,
+    "name": "Penne Arrabiata",
+    "image": "https://img.spoonacular.com/recipes/655573-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "Cooked rice",
-      "3 clv garlic, chopped",
-      "3 green onions, sliced",
-      "1 tablespoon (15 ml) honey",
-      "1 jalapeno pepper (seeded), 1/4 inch chunks",
-      "2 tablespoons (30 ml) lime juice",
-      "1 mango (seeded), 1/2 inch chunks",
-      "1 fresh pineapple, 1/2 inch chunks",
-      "1 sweet red pepper, 1/4 inch chunks",
-      "4 boneless, skinless chicken breasts"
+      "1 can (14 1/2 oz) whole tomato, chopped",
+      "3 tablespoons parsley, fresh, minced",
+      "2 Cloves garlic, minced",
+      "2 tablespoons Olive oil",
+      "1 pkt (14 oz) Penne (pasta quills)",
+      "2 dried red peppers"
     ],
     "steps": [
-      "Make marinade of 1/3 cup lime juice, 1/3 cup olive oil, 1 teaspoon salt, and 1/4 teaspoon pepper.Marinate chicken overnight.",
-      "Combine salsa.",
-      "Saute pineapple, mango, peppers, onions, and garlic.",
-      "Add lime juice and honey and refrigerate (up to 24 hours).Bring to room temperature to serve. Grill chicken breasts and serve with sauce and white rice."
+      "Bring a large pot of water to a boil.",
+      "Saute about 1 teaspoon of dried red pepper in a 3 tbsp. olive oil.",
+      "Add 5 cloves fresh minced garlic, 2 tbsp.Fresh Italian parsley, minced.When these ingredients are not, but not smoking, add 1 can tomatoes, chopped. (I like Pomi tomatoes which comes in a box). Stir, cover and cook untilthe sauce i heated. Cook the Penne in salted boiling water. Cook until al dante.",
+      "Drain and add to sauce.",
+      "Mix throughly Just before serving, add some coarsely chopped fresh basil and a little more parsley.",
+      "Serve immediately."
     ],
     "imagePad": 0.085
   }

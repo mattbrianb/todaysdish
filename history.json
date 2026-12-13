@@ -3536,6 +3536,24 @@
       "meal": "dinner",
       "name": "Grilled Chicken With Pineapple Salsa",
       "id": 645670
+    },
+    {
+      "date": "2026-12-13",
+      "meal": "breakfast",
+      "name": "Cherry Pancakes for One",
+      "id": 637776
+    },
+    {
+      "date": "2026-12-13",
+      "meal": "lunch",
+      "name": "Turkey and Rice Stuffed Acorn Squash",
+      "id": 663985
+    },
+    {
+      "date": "2026-12-13",
+      "meal": "dinner",
+      "name": "Penne Arrabiata",
+      "id": 655573
     }
   ]
 }
