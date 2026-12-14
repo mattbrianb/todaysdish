@@ -3554,6 +3554,24 @@
       "meal": "dinner",
       "name": "Penne Arrabiata",
       "id": 655573
+    },
+    {
+      "date": "2026-12-14",
+      "meal": "breakfast",
+      "name": "Healthy Black Forest Baked Oatmeal",
+      "id": 646442
+    },
+    {
+      "date": "2026-12-14",
+      "meal": "lunch",
+      "name": "Moroccan chickpea and lentil stew",
+      "id": 652417
+    },
+    {
+      "date": "2026-12-14",
+      "meal": "dinner",
+      "name": "Easy Ginger Beef Broccoli",
+      "id": 641975
     }
   ]
 }
