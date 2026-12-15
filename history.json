@@ -3572,6 +3572,24 @@
       "meal": "dinner",
       "name": "Easy Ginger Beef Broccoli",
       "id": 641975
+    },
+    {
+      "date": "2026-12-15",
+      "meal": "breakfast",
+      "name": "Simple Whole Wheat Crepes",
+      "id": 716407
+    },
+    {
+      "date": "2026-12-15",
+      "meal": "lunch",
+      "name": "Herb Roasted Chicken",
+      "id": 646673
+    },
+    {
+      "date": "2026-12-15",
+      "meal": "dinner",
+      "name": "Lemon Chickpea & Tomato Stew",
+      "id": 649560
     }
   ]
 }

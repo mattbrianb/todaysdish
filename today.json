@@ -1,76 +1,78 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "breakfast": {
-    "id": 646442,
-    "name": "Healthy Black Forest Baked Oatmeal",
-    "image": "https://img.spoonacular.com/recipes/646442-556x370.jpg",
+    "id": 716407,
+    "name": "Simple Whole Wheat Crepes",
+    "image": "https://img.spoonacular.com/recipes/716407-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 cup rolled oats (not instant)",
-      "\u00bd cup applesauce",
-      "\u00bd cup fat free milk (or dairy free milk, to make vegan)",
-      "\u00be cup pitted cherries (fresh or frozen)",
-      "\u00bd Tsp. vanilla extract",
-      "\u00bc cup chocolate chips",
-      "1 Tbsp. chia seeds",
-      "1 Tbsp. cocoa powder"
+      "3 Tablespoons butter, melted",
+      "3 eggs",
+      "1 Tablespoon maple syrup (optional)",
+      "1 cup milk",
+      "pinch of sea salt",
+      "1 cup white whole wheat flour"
     ],
     "steps": [
-      "Preheat oven to 375",
-      "Combine all ingredients in a medium bowl.",
-      "Spray a muffin tin with cooking oil. Fill the tin to the top with oats. It should make about six  eight oatmeal cakes.",
-      "Bake uncovered for 20 minutes. For a light crust, broil for an additional 3-5 minutes until lightly browned.",
-      "Serve on its own or with fresh fruit, yogurt, or milk."
+      "Place all ingredients in a blender and mix until smooth. The batter should be thin.",
+      "Let it sit at least 30 minutes\u2014or even overnight.When it comes time to cook your cr\u00eapes you can do it the traditional way, in a cr\u00eape pan, or you can use an electric cr\u00eape maker."
     ]
   },
   "lunch": {
-    "id": 652417,
-    "name": "Moroccan chickpea and lentil stew",
-    "image": "https://img.spoonacular.com/recipes/652417-556x370.jpg",
-    "cookTime": 30,
+    "id": 646673,
+    "name": "Herb Roasted Chicken",
+    "image": "https://img.spoonacular.com/recipes/646673-556x370.jpg",
+    "cookTime": 240,
     "ingredients": [
-      "1 cup broccoli",
-      "1 can chickpeas, rinsed and drained",
-      "2 large carrots, chopped",
-      "2 celery stalks, chopped ili 1/3 cup chopped celery root",
-      "\u00bd cup cooked lentils",
-      "1 cup couscous",
-      "Fresh cilantro, optional",
-      "\u215b tsp ground cinnamon",
-      "2 tsp ground cumin",
-      "\u00bd tsp ground turmeric",
-      "1 Tbs lemon juice",
-      "2 tsp olive oil",
-      "2 tsp paprika",
-      "Salt and pepper",
-      "2-3 Tbs tomato paste",
-      "1 \u00bd cups water"
+      "2 bay leaves",
+      "1/3 cup brown sugar",
+      "1 stick butter",
+      "1/2 teaspoon dried basil",
+      "1 tablespoon dried rosemary",
+      "1 tablespoon dried thyme",
+      "1 tablespoon fennel seeds crushed",
+      "6 cups ice water",
+      "Kosher Salt, to taste",
+      "1 tablespoon coarse black pepper",
+      "4 cups water",
+      "1 3 lb whole chicken"
     ],
     "steps": [
-      "Heat oil in large saucepan over medium-high heat, add onion and cook for about 3 minutes.",
-      "Add celery, carrot and broccoli to pan and saut for about 5 minutes.",
-      "Add in all seasonings and cook additional 1 minute.",
-      "Add water, tomato paste, chickpeas and lentils, bring to a boil. Cover, reduce heat to low and simmer for 20 minutes.Meanwhile, cook couscous in separate pan according to package directions.",
-      "Add cilantro and lemon juice to stew and serve over warm couscous."
+      "For the brine, combine the water, salt, sugar, half of the dried herbs and bay leaves into a large saucepan.  Bring the mixture to a boil, stirring to dissolve the salt and sugar.  Reduce to heat to low and simmer for 10 min so the flavors of the herbs can be drawn out.",
+      "Pour the brine into a deep set large bowl and cool it down with your ice water.  Set aside.Clean the chicken by rinsing out the cavity and outer skin and place on a clean surface.  Be sure not to contaminate any vegetables or other ingredients, because no one is a fan of salmonella!",
+      "Place the chicken in the brine,  make sure it is completely immersed in the brine.  Cover and allow to marinate for at least an hour and up to 6 hours.Preheat the oven to 375F.",
+      "Remove the chicken from the brine and place on a clean surface.  Pat the chicken dry with a paper towel as shown.  Separate the skin from the flesh, you can do this by carefully inserting your fingers underneath the skin and gently pull up to create a space or pocket.  Take the butter and rub it underneath the skin and flesh  this will make your chicken moist and tender while accentuating the flavor of the herbs in the meat.  Coat the skin with te remaining herbs and place in a roasting pan, if more herbs are needed just add more.",
+      "Bake the chicken for about 1 hour and 10 minutes, basting the chicken half way through and again during the last 10 minutes.  To test the doneness of your chicken, insert a meat thermometer into the thickest part of the breast, it should read 165F.  If you do not own a thermometer, cut into the chicken and if it releases pink juices it is undercooked.  Your chicken is done when the juices are a clear yellow.",
+      "Transfer the chicken to a carving board and allow it to rest for 10-20 minutes.  This allows the juices to settle into the meat so it does not end up running out all over the board.  To serve, begin carving the legs it is easiest to cut at the joints.",
+      "Remove the wings and then the legs and thighs the same way.  To carve each breast, start at the breabone and cut downward and parallel to the rib cage.  Then make a deep horizontal cut right above the thigh and wing joints.  You can choose to serve the breasts whole or cut them into thin slices."
     ]
   },
   "dinner": {
-    "id": 641975,
-    "name": "Easy Ginger Beef Broccoli",
-    "image": "https://img.spoonacular.com/recipes/641975-556x370.jpg",
+    "id": 649560,
+    "name": "Lemon Chickpea & Tomato Stew",
+    "image": "https://img.spoonacular.com/recipes/649560-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "4 cups broccoli, chopped",
-      "1 10.5-ounce can beef or chicken broth",
-      "1/4 cup flour",
-      "1/4 teaspoon fresh ginger, minced",
-      "1 clove garlic, minced",
-      "1 pound boneless round steak, cut into bite size strips",
-      "2 tablespoons soy sauce",
-      "2 tablespoons sugar"
+      "4 bay leaves- broken",
+      "2 15 ounces cans chickpeas, drained and rinsed",
+      "5 cups chicken broth",
+      "1 teaspoon crushed red pepper",
+      "1 Clove garlic, chopped",
+      "3 Minced garlic cloves",
+      "1 Fresno or Jalapeno chili seeded, stemmed& minced",
+      "4 tablespoons fresh lemon juice& 1 tsp lemon zest",
+      "1 tablespoon Olive oil",
+      "1 1/2 teaspoons dried oregano, crumbled",
+      "Salt& Pepper",
+      "1 Shallot, chopped",
+      "2 cups fresh chard or spinach loosely chopped",
+      "1 1/2 cups Oven Dried tomatoes coarsely chopped,"
     ],
     "steps": [
-      "In a small bowl, combine flour, broth, sugar, and soy sauce. Stir until sugar and flour are dissolved.In a large skillet or wok over high heat, cook and stir beef 2 to 4 minutes, or until browned. Stir in broth mixture, ginger, garlic, and broccoli. Bring to a boil, then reduce heat. Simmer 5 to 10 minutes, or until sauce thickens.Excellent served over rice."
+      "In a large saucepan, heat the olive oil.",
+      "Add the shallot & garlic and cook over medium heat, stirring, until soft, about 5 minutes.",
+      "Add the chickpeas, chile, oregano, bay leaf and crushed red pepper and season with salt & pepper.Cook, stirring frequently, until the herbs are fragrant and the chickpeas are hot and starting to brown- (careful they sometimes jump out of the pan), about 5-7 minutes.",
+      "Add the broth, lemon zest, lemon juice and bring to a boil.Simmer the stew over moderately low heat until the broth is reduced by half, about 20 minutes.Stir in the Oven-Dried Tomatoes, garlic and chard and simmer for 5 minutes.Discard the bay leaf.Season the stew with salt & pepper and serve with warm crusty bread to soak up the juices."
     ]
   }
 }
