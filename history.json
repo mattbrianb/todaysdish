@@ -3590,6 +3590,24 @@
       "meal": "dinner",
       "name": "Lemon Chickpea & Tomato Stew",
       "id": 649560
+    },
+    {
+      "date": "2026-12-16",
+      "meal": "breakfast",
+      "name": "Cocoa Protein Pancakes",
+      "id": 157259
+    },
+    {
+      "date": "2026-12-16",
+      "meal": "lunch",
+      "name": "Spicy Salad with Kidney Beans, Cheddar, and Nuts",
+      "id": 157344
+    },
+    {
+      "date": "2026-12-16",
+      "meal": "dinner",
+      "name": "Garbanzo Beans & Greens",
+      "id": 644173
     }
   ]
 }
