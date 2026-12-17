@@ -3608,6 +3608,24 @@
       "meal": "dinner",
       "name": "Garbanzo Beans & Greens",
       "id": 644173
+    },
+    {
+      "date": "2026-12-17",
+      "meal": "breakfast",
+      "name": "TROPICAL BANANA GREEN SMOOTHIE",
+      "id": 663845
+    },
+    {
+      "date": "2026-12-17",
+      "meal": "lunch",
+      "name": "Ham and Red Bean Soup",
+      "id": 646185
+    },
+    {
+      "date": "2026-12-17",
+      "meal": "dinner",
+      "name": "Sauteed Chicken With Mushrooms and Cream",
+      "id": 659419
     }
   ]
 }
