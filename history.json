@@ -3662,6 +3662,24 @@
       "meal": "dinner",
       "name": "Cheddar Polenta with Sun-dried Tomatoes & Shrimp",
       "id": 637515
+    },
+    {
+      "date": "2026-12-20",
+      "meal": "breakfast",
+      "name": "Simple Protein Pancakes",
+      "id": 1021260
+    },
+    {
+      "date": "2026-12-20",
+      "meal": "lunch",
+      "name": "Old Fashioned Mac and Cheese",
+      "id": 653593
+    },
+    {
+      "date": "2026-12-20",
+      "meal": "dinner",
+      "name": "Dutch Oven Paella",
+      "id": 631747
     }
   ]
 }
