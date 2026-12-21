@@ -3680,6 +3680,24 @@
       "meal": "dinner",
       "name": "Dutch Oven Paella",
       "id": 631747
+    },
+    {
+      "date": "2026-12-21",
+      "meal": "breakfast",
+      "name": "Gluten-Free Chocolate-Pecan Quickbread",
+      "id": 644878
+    },
+    {
+      "date": "2026-12-21",
+      "meal": "lunch",
+      "name": "Balsamic Marinated Lamb Chops",
+      "id": 633932
+    },
+    {
+      "date": "2026-12-21",
+      "meal": "dinner",
+      "name": "Slow Cooker Poblano Corn Chowder with Chicken and Chorizo",
+      "id": 660297
     }
   ]
 }
