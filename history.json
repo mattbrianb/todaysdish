@@ -3698,6 +3698,24 @@
       "meal": "dinner",
       "name": "Slow Cooker Poblano Corn Chowder with Chicken and Chorizo",
       "id": 660297
+    },
+    {
+      "date": "2026-12-22",
+      "meal": "breakfast",
+      "name": "Easy Cheesy Scrambled Eggs",
+      "id": 641890
+    },
+    {
+      "date": "2026-12-22",
+      "meal": "lunch",
+      "name": "Persian Rhubarb Stew (Khoresh Rivas)",
+      "id": 655771
+    },
+    {
+      "date": "2026-12-22",
+      "meal": "dinner",
+      "name": "Boozy Bbq Chicken",
+      "id": 635675
     }
   ]
 }
