@@ -3716,6 +3716,24 @@
       "meal": "dinner",
       "name": "Boozy Bbq Chicken",
       "id": 635675
+    },
+    {
+      "date": "2026-12-23",
+      "meal": "breakfast",
+      "name": "Banana Smoothie Boost",
+      "id": 634180
+    },
+    {
+      "date": "2026-12-23",
+      "meal": "lunch",
+      "name": "Rice and Peas with Coconut Curry Mackerel",
+      "id": 716364
+    },
+    {
+      "date": "2026-12-23",
+      "meal": "dinner",
+      "name": "Easy Beef Bourguignon",
+      "id": 641842
     }
   ]
 }
