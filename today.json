@@ -1,71 +1,91 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "breakfast": {
-    "id": 634180,
-    "name": "Banana Smoothie Boost",
-    "image": "https://img.spoonacular.com/recipes/634180-556x370.jpg",
+    "id": 664054,
+    "name": "Turkey Sausage, Chard & Sweet Potato Breakfast Scramble",
+    "image": "https://img.spoonacular.com/recipes/664054-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "2/3 cup almond milk",
-      "1 frozen banana",
-      "shaved chocolate",
-      "2 teaspoons coffee",
-      "1 teaspoon honey"
+      "3 baby portabella mushrooms, coarsely chopped",
+      "6 ounces Diestel Breakfast Sausage",
+      "2-3 stalks rainbow chard, stems removed and chopped, leaves chopped",
+      "6 eggs",
+      "2 stalks green onion, chopped",
+      "2 teaspoons olive oil",
+      "\u00bd sweet potato",
+      "\u00bc cup water"
     ],
     "steps": [
-      "Mix everything but shaved chocolate up in a blender. pour into glass and sprinkle chocolate on top."
+      "In a medium-sized skillet, heat about two teaspoons of olive oil on medium heat.",
+      "Add the chopped sweet potato and saut 3 or 4 minutes before adding a little liquid and covering. In about 2 minutes, check to see if the liquid has burned off. If it has, add a little more and cover again. Repeat this several times until the sweet potato is soften, but still al dente.",
+      "Add the mushrooms and the chopped chard stems. Saut another 3 to 5 minutes and add additional liquid if necessary.Move the veggies to one side of the skillet with a wooden spoon and add the ground breakfast sausage. Brown the meat and using the wooden spoon break it apart. Continue sauting until the sausage is cooked all the way through.Immediately add the green onion and chard leaves. Allow to steam for about 30 seconds before pouring the scrambled egg mixture evenly over the meat and veggies. This is where the technique comes in. Avoid the temptation to stir. Simply allow the skillet to sit 2 to three minutes. Then, using a wooden spoon or spatula, begin flipping sections of egg and veggies (similar to how you would fold whipped egg whites into a cake batter, just gently fold the scramble onto itself). Once all sections have been flipped over, everything to sit and cook another 2 or 3 minutes. Repeat the flipping.  Continue doing this until the egg is no longer cooking to the skillet.",
+      "Serve with your favorite toppings!"
     ]
   },
   "lunch": {
-    "id": 716364,
-    "name": "Rice and Peas with Coconut Curry Mackerel",
-    "image": "https://img.spoonacular.com/recipes/716364-556x370.jpg",
+    "id": 631843,
+    "name": "17 Bean White Chicken Chili",
+    "image": "https://img.spoonacular.com/recipes/631843-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "2 cups of coconut milk",
-      "1 tablespoon of corn starch",
-      "2 tablespoons of curry powder",
-      "1 clove of garlic (chopped)",
-      "Seasoning cubes",
-      "1 medium piece of Mackerel (chopped in 4 pieces)",
-      "1/2 bulb of onion",
-      "1/2 cup of red kidney beans",
-      "1 cup of Rice",
-      "3 scotch bonnet peppers"
+      "1 pound Assorted Dry Beans, Cooked According to Package Directions",
+      "5 cups Chicken Broth",
+      "3 Chicken Breasts",
+      "3 tablespoons Cornstarch",
+      "3 tablespoons Cold Water",
+      "1 cup Corn",
+      "1 Bell Pepper, Chopped",
+      "1/2 Large Onion, Chopped",
+      "2 cloves Garlic, Minced",
+      "1 can Diced Green Chiles",
+      "1 Tomato, Chopped",
+      "1/2 Lime, Squeezed",
+      "1 tablespoon Cumin",
+      "1 tablespoon Chili Powder",
+      "1 teaspoon Oregano",
+      "1/4 teaspoon Crushed Red Pepper",
+      "1/4 teaspoon Pepper",
+      "1 Small Bunch Cilantro, Chopped",
+      "Salt to Taste",
+      "1 teaspoon Corriander",
+      "1 teaspoon Corriander"
     ],
     "steps": [
-      "Pour 1 cup of coconut milk in a pot with 1 seasoning cube and allow to boil for a minute.",
-      "Pour in your rice and peas in the boiling coconut milk and pour 2 cups of water and leave to boil till the rice and peas are soft on low heat.In a separate pot, season and bring the mackerel to boil in the rest of the coconut milk, curry powder and some water.Toss in the chopped onion, scotch bonnet peppers and garlic and allow to simmer on medium heat.Once the fish is cooked, add the corn starch to thicken the sauce and allow to simmer for 4 minutes on low heat.",
-      "Serve with the rice and peas"
+      "Cook your beans according to package directions.",
+      "Add the broth to a large pot and bring to a boil.",
+      "Add in the chicken and cook through.",
+      "Shred chicken and set aside.",
+      "Mix together the water and cornstarch.",
+      "Add to broth and boil for a minute until slightly thickened.",
+      "Add the chicken back into the broth along with the corn, bell pepper, onion, garlic, chiles, tomato, and lime.",
+      "Add in the spices; the cumin, chile powder, oregano, coriander, crushed pepper, and pepper.",
+      "Add the cooked beans into the chili along with the cilantro.",
+      "Salt to taste and let simmer on low heat covered until ready to eat."
     ]
   },
   "dinner": {
-    "id": 641842,
-    "name": "Easy Beef Bourguignon",
-    "image": "https://img.spoonacular.com/recipes/641842-556x370.jpg",
-    "cookTime": 45,
+    "id": 641145,
+    "name": "Curry-Braised Chicken",
+    "image": "https://img.spoonacular.com/recipes/641145-556x370.jpg",
+    "cookTime": 75,
     "ingredients": [
-      "1 pound beef chuck (stewing beef)",
-      "4 medium carrots, roughly chopped into bite size",
-      "1 large onion, roughly chopped",
-      "2 pints button mushrooms (about 20 mushrooms), rinsed, stems removed, cut in half",
-      "1 cup red wine",
-      "2 cups beef broth",
-      "1/2 teaspoon dried thyme",
-      "1/2 teaspoon dried rosemary",
-      "1/4 teaspoon cayenne pepper",
-      "1 1/2 tablespoons all purpose flour",
-      "2 tablespoons extra virgin olive oil"
+      "basmati rice",
+      "1 Tbsp. palm or brown sugar",
+      "2 Tbsp. fish sauce",
+      "2 Tbsp. fresh lime juice, or wedges for serving",
+      "pepper",
+      "Salt",
+      "2 large boneless, skinless, chicken breasts",
+      "1 (14oz) can unsweetened coconut milk",
+      "2 Tbsp. grapeseed or vegetable oil",
+      "2 Tbsp. curry paste (green, red, or yellow)"
     ],
     "steps": [
-      "Cut your vegetables and set aside (put mushrooms in a separate bowl).",
-      "Cut beef into bite size and put in a bowl.",
-      "Sprinkle flour over and toss the meat around to coat lightly. With a large pot over high heat, add 1 tbsp olive oil. Wait for about a minute until the pot is really hot and add your beef (otherwise your meat will stay a grey color instead of a nice golden brown. If you do not have a large pot, do your beef in batches so as not to crowd the pot). Cook for about 5 minutes and turn the meat over. Cook for another 3-4 minutes until you get a nice color and remove from the pot (do not turn off the heat). Put aside in a bowl.",
-      "Add 1 tbsp olive oil to the pot and add onions, carrots, thyme and rosemary. Cook for about 7 minutes (stir frequently to keep the bottom of the pot from burning).",
-      "Put the meat back in the pot and add wine. Bring to boil, lower the heat and simmer for 5 minutes.",
-      "Add bay leaf, cayenne pepper, beef broth, and bring to boil. Lower the heat, cover, and simmer for 20 minutes.",
-      "Add mushrooms and simmer for 30 minutes.",
-      "Remove bay leaf, season with salt and pepper, and serve."
+      "Preheat your oven to 325 degrees Fahrenheit.",
+      "Cut the chicken breasts in half.",
+      "Heat oil over medium-high in a Dutch oven. Dust chicken with salt and pepper, then brown 1-2 minutes per side in the oil, working in batches. Set chicken aside.",
+      "Add curry paste to the Dutch oven, then use a wooden spoon to break up large pieces and work the paste into the hot oil. Once combined, add the coconut milk and use the wooden spoon to release any browned pieces of chicken stuck to the pot. Stir in the fish sauce and sugar.Cover the Dutch oven and place in the oven.",
+      "Bake for 45-55 minutes, or until chicken is cooked through and no longer pink.Stir in the lime juice and serve with cooked rice."
     ]
   }
 }

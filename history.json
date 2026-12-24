@@ -3734,6 +3734,24 @@
       "meal": "dinner",
       "name": "Easy Beef Bourguignon",
       "id": 641842
+    },
+    {
+      "date": "2026-12-24",
+      "meal": "breakfast",
+      "name": "Turkey Sausage, Chard & Sweet Potato Breakfast Scramble",
+      "id": 664054
+    },
+    {
+      "date": "2026-12-24",
+      "meal": "lunch",
+      "name": "17 Bean White Chicken Chili",
+      "id": 631843
+    },
+    {
+      "date": "2026-12-24",
+      "meal": "dinner",
+      "name": "Curry-Braised Chicken",
+      "id": 641145
     }
   ]
 }
