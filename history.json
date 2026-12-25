@@ -3752,6 +3752,24 @@
       "meal": "dinner",
       "name": "Curry-Braised Chicken",
       "id": 641145
+    },
+    {
+      "date": "2026-12-25",
+      "meal": "breakfast",
+      "name": "Sun Dried Tomato and Herb Baked Eggs",
+      "id": 662276
+    },
+    {
+      "date": "2026-12-25",
+      "meal": "lunch",
+      "name": "Vegetable Coconut Sambar",
+      "id": 716097
+    },
+    {
+      "date": "2026-12-25",
+      "meal": "dinner",
+      "name": "How to Make the Cheesiest Bowtie Mac and Cheese",
+      "id": 715595
     }
   ]
 }
