@@ -3770,6 +3770,24 @@
       "meal": "dinner",
       "name": "How to Make the Cheesiest Bowtie Mac and Cheese",
       "id": 715595
+    },
+    {
+      "date": "2026-12-26",
+      "meal": "breakfast",
+      "name": "Caprese Quick Bread",
+      "id": 636962
+    },
+    {
+      "date": "2026-12-26",
+      "meal": "lunch",
+      "name": "Farm Fresh Vegetable Stew",
+      "id": 642610
+    },
+    {
+      "date": "2026-12-26",
+      "meal": "dinner",
+      "name": "Cider-Braised Pork Shoulder With Caramelized Onion and Apple Confit",
+      "id": 639401
     }
   ]
 }
