@@ -3788,6 +3788,24 @@
       "meal": "dinner",
       "name": "Cider-Braised Pork Shoulder With Caramelized Onion and Apple Confit",
       "id": 639401
+    },
+    {
+      "date": "2026-12-27",
+      "meal": "breakfast",
+      "name": "Asparagus Eggs Benedict",
+      "id": 632928
+    },
+    {
+      "date": "2026-12-27",
+      "meal": "lunch",
+      "name": "A Classic Caesar Salad",
+      "id": 631890
+    },
+    {
+      "date": "2026-12-27",
+      "meal": "dinner",
+      "name": "Cod with Tomato-Olive-Chorizo Sauce and Mashed Potatoes",
+      "id": 639851
     }
   ]
 }
