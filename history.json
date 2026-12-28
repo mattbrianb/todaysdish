@@ -3806,6 +3806,24 @@
       "meal": "dinner",
       "name": "Cod with Tomato-Olive-Chorizo Sauce and Mashed Potatoes",
       "id": 639851
+    },
+    {
+      "date": "2026-12-28",
+      "meal": "breakfast",
+      "name": "Cinnamon French Toast Sticks",
+      "id": 764752
+    },
+    {
+      "date": "2026-12-28",
+      "meal": "lunch",
+      "name": "Cranberry and Orange Juice Spareribs",
+      "id": 640349
+    },
+    {
+      "date": "2026-12-28",
+      "meal": "dinner",
+      "name": "Popcorn Chicken",
+      "id": 716358
     }
   ]
 }
