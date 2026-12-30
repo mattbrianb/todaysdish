@@ -3842,6 +3842,24 @@
       "meal": "dinner",
       "name": "Berry & Ricotta Danishes",
       "id": 634846
+    },
+    {
+      "date": "2026-12-30",
+      "meal": "breakfast",
+      "name": "Sunday Morning Doughnuts",
+      "id": 662303
+    },
+    {
+      "date": "2026-12-30",
+      "meal": "lunch",
+      "name": "A Christmas With Peking Duck",
+      "id": 631888
+    },
+    {
+      "date": "2026-12-30",
+      "meal": "dinner",
+      "name": "Ahi Tuna Ceviche",
+      "id": 632021
     }
   ]
 }
