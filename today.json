@@ -1,87 +1,69 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "breakfast": {
-    "id": 716356,
-    "name": "Yoghurt Chicken and Garlic Potatoes",
-    "image": "https://img.spoonacular.com/recipes/716356-556x370.jpg",
+    "id": 716417,
+    "name": "Strawberry Shortcake w. Mini Strawberry PopTarts",
+    "image": "https://img.spoonacular.com/recipes/716417-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "1 teaspoon of Butter",
-      "2 Chicken Breasts",
-      "1/2 teaspoon of chilli powder",
-      "1 teaspoon of curry",
-      "2 garlic cloves",
-      "1/2 teaspoon of ginger powder (small chunk of ginger equivalent)",
-      "2 seasoning cubes",
-      "A handful of sliced onions",
-      "2 large potatoes",
-      "1/3 cup water",
-      "2 tablespoons of plain yoghurt"
+      "1 Tbs + 1 cup heavy whipping cream",
+      "1 pie crust dough, homemade or store-bought",
+      "pinch of sea salt",
+      "1 lb. strawberries (I always get Driscoll's organic\u2014yes, even when I'm not writing about Driscoll's)",
+      "1/4 cup strawberry jam",
+      "1 tsp + 2 tsp vanilla sugar (or plain sugar)"
     ],
-    "steps": [
-      "Blend the yoghurt, curry, seasoning cubes, ginger powder, chilli powder and water together.",
-      "Pour over chicken and leave to marinate for a\u00a0few hours. (2~3 hours should be fine)",
-      "Heat up the oven to 380F, spr",
-      "Inkle the marinated chicken with the sliced onions and place the chicken to cook for 35~40 minutes.In a\u00a0pot, wash your potatoes and place in the pot to boil.Crush your garlic\u00a0cloves and mix with the butter.Once the potatoes are soft, drain the water out, rub the garlic\u00a0butter on the potatoes and sprinkle your basil leaves on it, I boiled my potatoes with its skin because I wanted the extra fibre content.",
-      "Serve with the chicken when its ready.\u00a0"
-    ]
+    "steps": []
   },
   "lunch": {
-    "id": 646930,
-    "name": "Homemade Broccoli Cheddar Soup",
-    "image": "https://img.spoonacular.com/recipes/646930-556x370.jpg",
+    "id": 636118,
+    "name": "Brined Chicken Breast with Saut\u00e9ed Onion Dipping Sauce",
+    "image": "https://img.spoonacular.com/recipes/636118-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "8 cups raw broccoli, florets and stalk, chopped",
-      "1 shallot, chopped",
-      "1 lemon, juiced",
-      "3 cups vegetable broth",
-      "1 teaspoon pepper",
-      "1 teaspoon salt",
-      "1 small red onion, chopped",
-      "1 cup plain yogurt",
-      "3 cups Yukon Gold potatoes, rough chop (skin on)",
-      "1 cup parsley",
-      "1 bay leaf",
-      "1/2 cup olive oil",
-      "1 cup almond milk, plain flavor",
-      "1 1/2 cups shredded cheddar cheese"
+      "Freshly-ground black pepper to taste",
+      "2-3 lbs. boneless chicken breast",
+      "1 tsp. cumin",
+      "Juice of 1 lime",
+      "1 tsp. lemon juice",
+      "1 Tbs. dried oregano",
+      "Salt to taste",
+      "3 tablespoons sugar",
+      "1 sweet onion \u2013 sliced",
+      "3 Tbs. vinegar",
+      "3 1/2 cups water"
     ],
     "steps": [
-      "In your soup pot, saute over med-high heat: 2 Tbsp of your olive oil with the shallot, onion and jalapeno. When cooked lightly, add in lemon juice, veggie broth, remaining oil, salt and pepper. Reduce heat to medium.",
-      "Add Potatoes and bring broth to a boil. Cook until potatoes are tender.",
-      "Add chopped Broccoli (florets and steams). Remember to leave out a few florets for later use though.Cover with lid, when broccoli is tender, turn heat off.",
-      "Transfer contents of pot into a large mixing bowl. Allow to cool slightly.",
-      "Add to the bowl the fresh parsley, Chobani and almond milk. Fold new ingredients into the hot soup mixture.",
-      "In batches, puree the soup in a food-processor (maybe someday soon, a Vitamix!) style blender. Soup should be smooth-no lumps or chunks. In the soup pot, add the broccoli florets, a dash of veggie broth and saute covered for about a minute until tender.",
-      "Add the pureed soup back into the soup pot.",
-      "Add a bay leaf and a few pinches of chopped basil (optional). Simmer uncovered for at least twenty minutes to cook out all the air bubbles. Stir constantly for the first few minutes.",
-      "Remove the bay leaf before serving or storing."
+      "For the Dipping Sauce:Saut the onion in a tablespoon of olive oil until transparent.",
+      "Let the onion cool.",
+      "Place the onion in a food processor and add the rest of the ingredients.  Give a few good chops until the desired consistency is reached."
     ]
   },
   "dinner": {
-    "id": 637067,
-    "name": "Caramelized Tofu & Gala Apple Salad",
-    "image": "https://img.spoonacular.com/recipes/637067-556x370.jpg",
+    "id": 645732,
+    "name": "Grilled Ham and Cheese French Toast For A Quick Weeknight Dinner",
+    "image": "https://img.spoonacular.com/recipes/645732-556x370.jpg",
     "cookTime": 45,
     "ingredients": [
-      "2 tablespoons brown sugar",
-      "1 tablespoon butter",
-      "14 ounces extra-firm tofu, baked",
-      "1 gala apple, peeled and diced",
-      "2 cloves garlic, minced",
-      "3 cups green leaf lettuce (I am using baby",
-      "12 wholes raw pecans",
-      "1/4 cup water"
+      "1/2 cup buttermilk",
+      "2 egg whites or 1 large egg",
+      "1/4 cup spicy brown mustard or Dijon mustard",
+      "8 slices Oroweat healthfull nutty grain or hearty wheat bread",
+      "4 slices (1 oz each) reduced-fat Havarti, Swiss or Jarlsberg cheese",
+      "8 ounces sliced lean ham or turkey ham",
+      "3 deli style dill pickles, each sliced lengthwise into thin slices",
+      "2 tablespoons reduced-fat butter or Smart Balance Heart Right Light"
     ],
     "steps": [
-      "First thing of action: bake your tofu. Preheat the oven to 350F.",
-      "Let tofu sit on a kitchen towel for 15 minutes, turning once, to absorb moisture.",
-      "Cut tofu into 1 inch cubes.",
-      "Brush them lightly with vegetable oil (I always use olive oil, but I am certain that this recipe would be best with a peanut oil).",
-      "Place them on a baking sheet and bake for 35 minutes, turning once.In a small pan, heat butter and garlic on low until the butter has just almost melted.",
-      "Add the apples, tofu, and salt. Bring heat up to medium, and cook for about 4 minutes. At this point you should add the water and stir every minute for the next 6-7 additional minutes, or until there is little moisture left in the pan. Turn off the heat, and add the brown sugar. Stir to incorporate all of the sugar.",
-      "Place on top of salad lettuce."
+      "Preheat oven to 350 degrees.",
+      "In a shallow bowl or pie plate, whisk together buttermilk and egg whites. Set aside.",
+      "Spread mustard on one side of each slice of bread.  Top 4 slices with 1 slice of cheese.  Arrange ham on top of cheese.",
+      "Add to each 3-4 thin slices of pickle. Top with remaining bread slices, mustard side down.",
+      "Melt 1 tablespoon reduced-fat butter in a large nonstick pan over medium heat.  Dip 2 sandwiches into buttermilk mixture; carefully flip and dip other side.  Dont soak the sandwiches in this mixture. Just lightly dip and remove sandwiches, allowing excess buttermilk mixture to drip back into dish.",
+      "Add sandwiches to pan; cover and cook 3-5 minutes.  Uncover, flip sandwiches, press top down with a spatula, cover and cook for 2-3 minutes until golden and cheese is melted.",
+      "Remove sandwiches, place on a baking sheet and keep warm in oven.",
+      "Repeat steps 4 and 5 with remaining 2 sandwiches.",
+      "Slice each sandwich in half and serve with a fork and knife."
     ]
   }
 }

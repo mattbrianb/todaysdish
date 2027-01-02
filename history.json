@@ -3896,6 +3896,24 @@
       "meal": "dinner",
       "name": "Caramelized Tofu & Gala Apple Salad",
       "id": 637067
+    },
+    {
+      "date": "2027-01-02",
+      "meal": "breakfast",
+      "name": "Strawberry Shortcake w. Mini Strawberry PopTarts",
+      "id": 716417
+    },
+    {
+      "date": "2027-01-02",
+      "meal": "lunch",
+      "name": "Brined Chicken Breast with Sautéed Onion Dipping Sauce",
+      "id": 636118
+    },
+    {
+      "date": "2027-01-02",
+      "meal": "dinner",
+      "name": "Grilled Ham and Cheese French Toast For A Quick Weeknight Dinner",
+      "id": 645732
     }
   ]
 }
